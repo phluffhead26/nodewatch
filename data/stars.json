@@ -1,40 +1,40 @@
 {
-"date": "2026-11-28",
+"date": "2026-11-29",
 "history_since": "2026-10-19",
 "graphql_queries": 6,
 "repos": {
 "kijai/ComfyUI-KJNodes": {
-"stars_now": 3503,
-"stars_30d": 76,
+"stars_now": 3510,
+"stars_30d": 78,
 "span_30d": 30,
-"stars_7d": 21,
+"stars_7d": 25,
 "span_7d": 7,
-"per_week": 17.7,
-"rel_30d_pct": 2.2,
+"per_week": 18.2,
+"rel_30d_pct": 2.3,
 "capped": false
 },
 "rgthree/rgthree-comfy": {
-"stars_now": 3709,
-"stars_30d": 80,
+"stars_now": 3715,
+"stars_30d": 83,
 "span_30d": 30,
 "stars_7d": 23,
 "span_7d": 7,
-"per_week": 18.7,
-"rel_30d_pct": 2.2,
+"per_week": 19.4,
+"rel_30d_pct": 2.3,
 "capped": false
 },
 "yolain/ComfyUI-Easy-Use": {
-"stars_now": 2846,
-"stars_30d": 40,
+"stars_now": 2850,
+"stars_30d": 44,
 "span_30d": 30,
-"stars_7d": 15,
+"stars_7d": 18,
 "span_7d": 7,
-"per_week": 9.3,
-"rel_30d_pct": 1.4,
+"per_week": 10.3,
+"rel_30d_pct": 1.6,
 "capped": false
 },
 "Kosinkadink/ComfyUI-VideoHelperSuite": {
-"stars_now": 1939,
+"stars_now": 1941,
 "stars_30d": 37,
 "span_30d": 30,
 "stars_7d": 12,
@@ -44,120 +44,120 @@
 "capped": false
 },
 "ltdrdata/ComfyUI-Impact-Pack": {
-"stars_now": 3389,
-"stars_30d": 37,
+"stars_now": 3391,
+"stars_30d": 38,
 "span_30d": 30,
-"stars_7d": 11,
+"stars_7d": 10,
 "span_7d": 7,
-"per_week": 8.6,
+"per_week": 8.9,
 "rel_30d_pct": 1.1,
 "capped": false
 },
 "pythongosssss/ComfyUI-Custom-Scripts": {
-"stars_now": 3241,
-"stars_30d": 12,
+"stars_now": 3244,
+"stars_30d": 15,
 "span_30d": 30,
-"stars_7d": 3,
+"stars_7d": 5,
 "span_7d": 7,
-"per_week": 2.8,
-"rel_30d_pct": 0.4,
+"per_week": 3.5,
+"rel_30d_pct": 0.5,
 "capped": false
 },
 "cubiq/ComfyUI_essentials": {
-"stars_now": 1218,
-"stars_30d": 13,
+"stars_now": 1219,
+"stars_30d": 14,
 "span_30d": 30,
-"stars_7d": 4,
+"stars_7d": 3,
 "span_7d": 7,
-"per_week": 3.0,
-"rel_30d_pct": 1.1,
+"per_week": 3.3,
+"rel_30d_pct": 1.2,
 "capped": false
 },
 "Fannovel16/comfyui_controlnet_aux": {
 "stars_now": 4304,
-"stars_30d": 61,
+"stars_30d": 56,
 "span_30d": 30,
-"stars_7d": 12,
+"stars_7d": 10,
 "span_7d": 7,
-"per_week": 14.2,
-"rel_30d_pct": 1.4,
+"per_week": 13.1,
+"rel_30d_pct": 1.3,
 "capped": false
 },
 "city96/ComfyUI-GGUF": {
-"stars_now": 4293,
-"stars_30d": 83,
+"stars_now": 4294,
+"stars_30d": 82,
 "span_30d": 30,
 "stars_7d": 9,
 "span_7d": 7,
-"per_week": 19.4,
-"rel_30d_pct": 2.0,
+"per_week": 19.1,
+"rel_30d_pct": 1.9,
 "capped": false
 },
 "crystian/ComfyUI-Crystools": {
-"stars_now": 2043,
-"stars_30d": 26,
+"stars_now": 2045,
+"stars_30d": 28,
 "span_30d": 30,
 "stars_7d": 6,
 "span_7d": 7,
-"per_week": 6.1,
-"rel_30d_pct": 1.3,
+"per_week": 6.5,
+"rel_30d_pct": 1.4,
 "capped": false
 },
 "ltdrdata/ComfyUI-Impact-Subpack": {
 "stars_now": 404,
-"stars_30d": 10,
+"stars_30d": 9,
 "span_30d": 30,
-"stars_7d": 3,
+"stars_7d": 1,
 "span_7d": 7,
-"per_week": 2.3,
-"rel_30d_pct": 2.5,
+"per_week": 2.1,
+"rel_30d_pct": 2.3,
 "capped": false
 },
 "chflame163/ComfyUI_LayerStyle": {
-"stars_now": 3225,
-"stars_30d": 27,
+"stars_now": 3227,
+"stars_30d": 29,
 "span_30d": 30,
-"stars_7d": 11,
+"stars_7d": 10,
 "span_7d": 7,
-"per_week": 6.3,
-"rel_30d_pct": 0.8,
+"per_week": 6.8,
+"rel_30d_pct": 0.9,
 "capped": false
 },
 "Deno2026/comfyui-deno-custom-nodes": {
 "stars_now": 238,
-"stars_30d": 42,
+"stars_30d": 41,
 "span_30d": 30,
 "stars_7d": 4,
 "span_7d": 7,
-"per_week": 9.8,
-"rel_30d_pct": 21.4,
+"per_week": 9.6,
+"rel_30d_pct": 20.8,
 "capped": false
 },
 "chrisgoringe/cg-use-everywhere": {
-"stars_now": 1045,
-"stars_30d": 0,
+"stars_now": 1046,
+"stars_30d": 1,
 "span_30d": 30,
 "stars_7d": 1,
 "span_7d": 7,
-"per_week": 0.0,
-"rel_30d_pct": 0.0,
+"per_week": 0.2,
+"rel_30d_pct": 0.1,
 "capped": false
 },
 "kijai/ComfyUI-WanVideoWrapper": {
-"stars_now": 6840,
-"stars_30d": 76,
+"stars_now": 6841,
+"stars_30d": 50,
 "span_30d": 30,
-"stars_7d": 17,
+"stars_7d": 16,
 "span_7d": 7,
-"per_week": 17.7,
-"rel_30d_pct": 1.1,
+"per_week": 11.7,
+"rel_30d_pct": 0.7,
 "capped": false
 },
 "Fannovel16/ComfyUI-Frame-Interpolation": {
 "stars_now": 1098,
 "stars_30d": 7,
 "span_30d": 30,
-"stars_7d": 3,
+"stars_7d": 1,
 "span_7d": 7,
 "per_week": 1.6,
 "rel_30d_pct": 0.6,
@@ -165,21 +165,21 @@
 },
 "ssitu/ComfyUI_UltimateSDUpscale": {
 "stars_now": 1588,
-"stars_30d": 6,
+"stars_30d": 5,
 "span_30d": 30,
 "stars_7d": 3,
 "span_7d": 7,
-"per_week": 1.4,
-"rel_30d_pct": 0.4,
+"per_week": 1.2,
+"rel_30d_pct": 0.3,
 "capped": false
 },
 "kijai/ComfyUI-Florence2": {
 "stars_now": 1765,
-"stars_30d": 5,
+"stars_30d": 6,
 "span_30d": 30,
 "stars_7d": 1,
 "span_7d": 7,
-"per_week": 1.2,
+"per_week": 1.4,
 "rel_30d_pct": 0.3,
 "capped": false
 },
@@ -187,20 +187,20 @@
 "stars_now": 243,
 "stars_30d": 4,
 "span_30d": 30,
-"stars_7d": 3,
+"stars_7d": 2,
 "span_7d": 7,
 "per_week": 0.9,
 "rel_30d_pct": 1.7,
 "capped": false
 },
 "cubiq/ComfyUI_IPAdapter_plus": {
-"stars_now": 6194,
-"stars_30d": 32,
+"stars_now": 6196,
+"stars_30d": 36,
 "span_30d": 30,
 "stars_7d": 6,
 "span_7d": 7,
-"per_week": 7.5,
-"rel_30d_pct": 0.5,
+"per_week": 8.4,
+"rel_30d_pct": 0.6,
 "capped": false
 },
 "Smirnov75/ComfyUI-mxToolkit": {
@@ -215,22 +215,22 @@
 },
 "WASasquatch/was-node-suite-comfyui": {
 "stars_now": 1905,
-"stars_30d": 21,
+"stars_30d": 18,
 "span_30d": 30,
-"stars_7d": 6,
+"stars_7d": 3,
 "span_7d": 7,
-"per_week": 4.9,
-"rel_30d_pct": 1.1,
+"per_week": 4.2,
+"rel_30d_pct": 1.0,
 "capped": false
 },
 "numz/ComfyUI-SeedVR2_VideoUpscaler": {
-"stars_now": 3010,
-"stars_30d": 54,
+"stars_now": 3011,
+"stars_30d": 56,
 "span_30d": 30,
-"stars_7d": 6,
+"stars_7d": 7,
 "span_7d": 7,
-"per_week": 12.6,
-"rel_30d_pct": 1.8,
+"per_week": 13.1,
+"rel_30d_pct": 1.9,
 "capped": false
 },
 "jags111/efficiency-nodes-comfyui": {
@@ -257,7 +257,7 @@
 "stars_now": 208,
 "stars_30d": 7,
 "span_30d": 30,
-"stars_7d": 3,
+"stars_7d": 2,
 "span_7d": 7,
 "per_week": 1.6,
 "rel_30d_pct": 3.5,
@@ -267,84 +267,84 @@
 "stars_now": 731,
 "stars_30d": -1,
 "span_30d": 30,
-"stars_7d": 1,
+"stars_7d": 0,
 "span_7d": 7,
 "per_week": -0.2,
 "rel_30d_pct": -0.1,
 "capped": false
 },
 "1038lab/ComfyUI-RMBG": {
-"stars_now": 2256,
-"stars_30d": 48,
+"stars_now": 2257,
+"stars_30d": 47,
 "span_30d": 30,
-"stars_7d": 16,
+"stars_7d": 14,
 "span_7d": 7,
-"per_week": 11.2,
-"rel_30d_pct": 2.2,
+"per_week": 11.0,
+"rel_30d_pct": 2.1,
 "capped": false
 },
 "ltdrdata/ComfyUI-Inspire-Pack": {
 "stars_now": 831,
 "stars_30d": 6,
 "span_30d": 30,
-"stars_7d": 3,
+"stars_7d": 1,
 "span_7d": 7,
 "per_week": 1.4,
 "rel_30d_pct": 0.7,
 "capped": false
 },
 "lquesada/ComfyUI-Inpaint-CropAndStitch": {
-"stars_now": 1222,
-"stars_30d": 8,
+"stars_now": 1223,
+"stars_30d": 6,
 "span_30d": 30,
-"stars_7d": 0,
+"stars_7d": 1,
 "span_7d": 7,
-"per_week": 1.9,
-"rel_30d_pct": 0.7,
+"per_week": 1.4,
+"rel_30d_pct": 0.5,
 "capped": false
 },
 "Gourieff/ComfyUI-ReActor": {
-"stars_now": 1414,
+"stars_now": 1415,
 "stars_30d": 23,
 "span_30d": 30,
-"stars_7d": 2,
+"stars_7d": 3,
 "span_7d": 7,
 "per_week": 5.4,
 "rel_30d_pct": 1.7,
 "capped": false
 },
 "willmiao/ComfyUI-Lora-Manager": {
-"stars_now": 1637,
-"stars_30d": 84,
+"stars_now": 1641,
+"stars_30d": 83,
 "span_30d": 30,
-"stars_7d": 23,
+"stars_7d": 27,
 "span_7d": 7,
-"per_week": 19.6,
-"rel_30d_pct": 5.4,
+"per_week": 19.4,
+"rel_30d_pct": 5.3,
 "capped": false
 },
 "sipherxyz/comfyui-art-venture": {
-"stars_now": 368,
-"stars_30d": 2,
+"stars_now": 369,
+"stars_30d": 3,
 "span_30d": 30,
-"stars_7d": 1,
+"stars_7d": 2,
 "span_7d": 7,
-"per_week": 0.5,
-"rel_30d_pct": 0.5,
+"per_week": 0.7,
+"rel_30d_pct": 0.8,
 "capped": false
 },
 "nunchaku-tech/ComfyUI-nunchaku": {
 "stars_now": 2935,
-"stars_30d": 4,
+"stars_30d": 5,
 "span_30d": 30,
 "stars_7d": 1,
 "span_7d": 7,
-"per_week": 0.9,
-"rel_30d_pct": 0.1,
+"per_week": 1.2,
+"rel_30d_pct": 0.2,
 "capped": false
 },
 "Jonseed/ComfyUI-Detail-Daemon": {
-"stars_now": 977,
+"stars_now": 978,
 "stars_30d": 5,
 "span_30d": 30,
 "stars_7d": 4,
@@ -364,13 +364,13 @@
 "capped": false
 },
 "Kosinkadink/ComfyUI-Advanced-ControlNet": {
-"stars_now": 1022,
-"stars_30d": -1,
+"stars_now": 1023,
+"stars_30d": -2,
 "span_30d": 30,
 "stars_7d": 0,
 "span_7d": 7,
-"per_week": -0.2,
-"rel_30d_pct": -0.1,
+"per_week": -0.5,
+"rel_30d_pct": -0.2,
 "capped": false
 },
 "aria1th/ComfyUI-LogicUtils": {
@@ -394,12 +394,12 @@
 "capped": false
 },
 "Kosinkadink/ComfyUI-AnimateDiff-Evolved": {
-"stars_now": 3574,
-"stars_30d": 10,
+"stars_now": 3575,
+"stars_30d": 12,
 "span_30d": 30,
-"stars_7d": 0,
+"stars_7d": 1,
 "span_7d": 7,
-"per_week": 2.3,
+"per_week": 2.8,
 "rel_30d_pct": 0.3,
 "capped": false
 },
@@ -407,20 +407,20 @@
 "stars_now": 615,
 "stars_30d": 0,
 "span_30d": 30,
-"stars_7d": 2,
+"stars_7d": 1,
 "span_7d": 7,
 "per_week": 0.0,
 "rel_30d_pct": 0.0,
 "capped": false
 },
 "pythongosssss/ComfyUI-WD14-Tagger": {
-"stars_now": 1275,
-"stars_30d": 14,
+"stars_now": 1276,
+"stars_30d": 15,
 "span_30d": 30,
 "stars_7d": 6,
 "span_7d": 7,
-"per_week": 3.3,
-"rel_30d_pct": 1.1,
+"per_week": 3.5,
+"rel_30d_pct": 1.2,
 "capped": false
 },
 "welltop-cn/ComfyUI-TeaCache": {
@@ -434,13 +434,13 @@
 "capped": false
 },
 "shadowcz007/comfyui-mixlab-nodes": {
-"stars_now": 1868,
-"stars_30d": -2,
+"stars_now": 1870,
+"stars_30d": 0,
 "span_30d": 30,
-"stars_7d": -1,
+"stars_7d": 1,
 "span_7d": 7,
-"per_week": -0.5,
-"rel_30d_pct": -0.1,
+"per_week": 0.0,
+"rel_30d_pct": 0.0,
 "capped": false
 },
 "Gourieff/comfyui-reactor-node": {
@@ -454,13 +454,13 @@
 "capped": false
 },
 "AlekPet/ComfyUI_Custom_Nodes_AlekPet": {
-"stars_now": 1537,
-"stars_30d": 1,
+"stars_now": 1538,
+"stars_30d": 3,
 "span_30d": 30,
 "stars_7d": 2,
 "span_7d": 7,
-"per_week": 0.2,
-"rel_30d_pct": 0.1,
+"per_week": 0.7,
+"rel_30d_pct": 0.2,
 "capped": false
 },
 "LAOGOU-666/Comfyui-Memory_Cleanup": {
@@ -484,10 +484,10 @@
 "capped": false
 },
 "Acly/comfyui-inpaint-nodes": {
-"stars_now": 1255,
+"stars_now": 1256,
 "stars_30d": 4,
 "span_30d": 30,
-"stars_7d": 2,
+"stars_7d": 3,
 "span_7d": 7,
 "per_week": 0.9,
 "rel_30d_pct": 0.3,
@@ -497,30 +497,30 @@
 "stars_now": 880,
 "stars_30d": 7,
 "span_30d": 30,
-"stars_7d": 0,
+"stars_7d": 1,
 "span_7d": 7,
 "per_week": 1.6,
 "rel_30d_pct": 0.8,
 "capped": false
 },
 "1038lab/ComfyUI-QwenVL": {
-"stars_now": 933,
-"stars_30d": 12,
+"stars_now": 935,
+"stars_30d": 13,
 "span_30d": 30,
-"stars_7d": 3,
+"stars_7d": 5,
 "span_7d": 7,
-"per_week": 2.8,
-"rel_30d_pct": 1.3,
+"per_week": 3.0,
+"rel_30d_pct": 1.4,
 "capped": false
 },
 "PowerHouseMan/ComfyUI-AdvancedLivePortrait": {
 "stars_now": 2697,
-"stars_30d": 10,
+"stars_30d": 9,
 "span_30d": 30,
 "stars_7d": 0,
 "span_7d": 7,
-"per_week": 2.3,
-"rel_30d_pct": 0.4,
+"per_week": 2.1,
+"rel_30d_pct": 0.3,
 "capped": false
 },
 "kijai/ComfyUI-segment-anything-2": {
@@ -534,33 +534,33 @@
 "capped": false
 },
 "PGCRT/CRT-Nodes": {
-"stars_now": 156,
-"stars_30d": 3,
+"stars_now": 158,
+"stars_30d": 4,
 "span_30d": 30,
-"stars_7d": 1,
+"stars_7d": 3,
 "span_7d": 7,
-"per_week": 0.7,
-"rel_30d_pct": 2.0,
+"per_week": 0.9,
+"rel_30d_pct": 2.6,
 "capped": false
 },
 "kijai/ComfyUI-MelBandRoFormer": {
 "stars_now": 267,
 "stars_30d": 4,
 "span_30d": 30,
-"stars_7d": 3,
+"stars_7d": 1,
 "span_7d": 7,
 "per_week": 0.9,
 "rel_30d_pct": 1.5,
 "capped": false
 },
 "Comfy-Org/ComfyUI_Nvidia_VFX_Nodes": {
-"stars_now": 775,
-"stars_30d": 29,
+"stars_now": 776,
+"stars_30d": 28,
 "span_30d": 30,
-"stars_7d": 4,
+"stars_7d": 3,
 "span_7d": 7,
-"per_week": 6.8,
-"rel_30d_pct": 3.9,
+"per_week": 6.5,
+"rel_30d_pct": 3.7,
 "capped": false
 },
 "TTPlanetPig/Comfyui_TTP_Toolset": {
@@ -585,32 +585,32 @@
 },
 "orssorbit/ComfyUI-wanBlockswap": {
 "stars_now": 169,
-"stars_30d": 1,
-"span_30d": 30,
-"stars_7d": 0,
-"span_7d": 7,
-"per_week": 0.2,
-"rel_30d_pct": 0.6,
-"capped": false
-},
-"kijai/ComfyUI-SUPIR": {
-"stars_now": 2313,
 "stars_30d": 0,
 "span_30d": 30,
-"stars_7d": -1,
+"stars_7d": 0,
 "span_7d": 7,
 "per_week": 0.0,
 "rel_30d_pct": 0.0,
 "capped": false
 },
-"cubiq/ComfyUI_InstantID": {
-"stars_now": 1841,
-"stars_30d": -5,
+"kijai/ComfyUI-SUPIR": {
+"stars_now": 2313,
+"stars_30d": -2,
 "span_30d": 30,
 "stars_7d": -1,
 "span_7d": 7,
-"per_week": -1.2,
-"rel_30d_pct": -0.3,
+"per_week": -0.5,
+"rel_30d_pct": -0.1,
+"capped": false
+},
+"cubiq/ComfyUI_InstantID": {
+"stars_now": 1841,
+"stars_30d": -3,
+"span_30d": 30,
+"stars_7d": -2,
+"span_7d": 7,
+"per_week": -0.7,
+"rel_30d_pct": -0.2,
 "capped": false
 },
 "jakechai/ComfyUI-JakeUpgrade": {
@@ -627,30 +627,30 @@
 "stars_now": 695,
 "stars_30d": 44,
 "span_30d": 30,
-"stars_7d": 12,
+"stars_7d": 8,
 "span_7d": 7,
 "per_week": 10.3,
 "rel_30d_pct": 6.8,
 "capped": false
 },
 "lrzjason/Comfyui-QwenEditUtils": {
-"stars_now": 860,
-"stars_30d": 0,
+"stars_now": 861,
+"stars_30d": 1,
 "span_30d": 30,
-"stars_7d": -1,
+"stars_7d": 0,
 "span_7d": 7,
-"per_week": 0.0,
-"rel_30d_pct": 0.0,
+"per_week": 0.2,
+"rel_30d_pct": 0.1,
 "capped": false
 },
 "kijai/ComfyUI-DepthAnythingV2": {
 "stars_now": 454,
-"stars_30d": 8,
+"stars_30d": 7,
 "span_30d": 30,
 "stars_7d": 1,
 "span_7d": 7,
-"per_week": 1.9,
-"rel_30d_pct": 1.8,
+"per_week": 1.6,
+"rel_30d_pct": 1.6,
 "capped": false
 },
 "bash-j/mikey_nodes": {
@@ -667,7 +667,7 @@
 "stars_now": 322,
 "stars_30d": 1,
 "span_30d": 30,
-"stars_7d": 1,
+"stars_7d": 0,
 "span_7d": 7,
 "per_week": 0.2,
 "rel_30d_pct": 0.3,
@@ -695,12 +695,12 @@
 },
 "jtydhr88/ComfyUI-Workflow-Encrypt": {
 "stars_now": 82,
-"stars_30d": 7,
+"stars_30d": 6,
 "span_30d": 30,
 "stars_7d": 1,
 "span_7d": 7,
-"per_week": 1.6,
-"rel_30d_pct": 9.3,
+"per_week": 1.4,
+"rel_30d_pct": 7.9,
 "capped": false
 },
 "SeanScripts/ComfyUI-Unload-Model": {
@@ -717,7 +717,7 @@
 "stars_now": 1238,
 "stars_30d": 1,
 "span_30d": 30,
-"stars_7d": 3,
+"stars_7d": 2,
 "span_7d": 7,
 "per_week": 0.2,
 "rel_30d_pct": 0.1,
@@ -737,7 +737,7 @@
 "stars_now": 2594,
 "stars_30d": 1,
 "span_30d": 30,
-"stars_7d": 1,
+"stars_7d": 0,
 "span_7d": 7,
 "per_week": 0.2,
 "rel_30d_pct": 0.0,
@@ -755,12 +755,12 @@
 },
 "kijai/ComfyUI-WanAnimatePreprocess": {
 "stars_now": 557,
-"stars_30d": 2,
+"stars_30d": 1,
 "span_30d": 30,
-"stars_7d": 1,
+"stars_7d": 0,
 "span_7d": 7,
-"per_week": 0.5,
-"rel_30d_pct": 0.4,
+"per_week": 0.2,
+"rel_30d_pct": 0.2,
 "capped": false
 },
 "StableLlama/ComfyUI-basic_data_handling": {
@@ -784,13 +784,13 @@
 "capped": false
 },
 "geroldmeisinger/ComfyUI-outputlists-combiner": {
-"stars_now": 211,
-"stars_30d": 2,
+"stars_now": 212,
+"stars_30d": 3,
 "span_30d": 30,
 "stars_7d": 2,
 "span_7d": 7,
-"per_week": 0.5,
-"rel_30d_pct": 1.0,
+"per_week": 0.7,
+"rel_30d_pct": 1.4,
 "capped": false
 },
 "kijai/ComfyUI-MMAudio": {
@@ -815,19 +815,19 @@
 },
 "scraed/LanPaint": {
 "stars_now": 1501,
-"stars_30d": 30,
+"stars_30d": 28,
 "span_30d": 30,
-"stars_7d": 8,
+"stars_7d": 6,
 "span_7d": 7,
-"per_week": 7.0,
-"rel_30d_pct": 2.0,
+"per_week": 6.5,
+"rel_30d_pct": 1.9,
 "capped": false
 },
 "cubiq/PuLID_ComfyUI": {
 "stars_now": 909,
 "stars_30d": -1,
 "span_30d": 30,
-"stars_7d": 0,
+"stars_7d": -1,
 "span_7d": 7,
 "per_week": -0.2,
 "rel_30d_pct": -0.1,
@@ -844,20 +844,20 @@
 "capped": false
 },
 "Acly/comfyui-tooling-nodes": {
-"stars_now": 684,
-"stars_30d": 3,
+"stars_now": 685,
+"stars_30d": 4,
 "span_30d": 30,
-"stars_7d": 1,
+"stars_7d": 2,
 "span_7d": 7,
-"per_week": 0.7,
-"rel_30d_pct": 0.4,
+"per_week": 0.9,
+"rel_30d_pct": 0.6,
 "capped": false
 },
 "chrisgoringe/cg-image-filter": {
 "stars_now": 138,
 "stars_30d": 3,
 "span_30d": 30,
-"stars_7d": 2,
+"stars_7d": 1,
 "span_7d": 7,
 "per_week": 0.7,
 "rel_30d_pct": 2.2,
@@ -865,21 +865,21 @@
 },
 "pamparamm/ComfyUI-ppm": {
 "stars_now": 295,
-"stars_30d": 17,
+"stars_30d": 16,
 "span_30d": 30,
 "stars_7d": 3,
 "span_7d": 7,
-"per_week": 4.0,
-"rel_30d_pct": 6.1,
+"per_week": 3.7,
+"rel_30d_pct": 5.7,
 "capped": false
 },
 "AIGODLIKE/AIGODLIKE-COMFYUI-TRANSLATION": {
 "stars_now": 2465,
-"stars_30d": 8,
+"stars_30d": 7,
 "span_30d": 30,
 "stars_7d": 0,
 "span_7d": 7,
-"per_week": 1.9,
+"per_week": 1.6,
 "rel_30d_pct": 0.3,
 "capped": false
 },
@@ -973,24 +973,24 @@
 "rel_30d_pct": 0.5,
 "capped": false
 },
-"kijai/ComfyUI-LivePortraitKJ": {
-"stars_now": 2210,
-"stars_30d": 3,
-"span_30d": 30,
-"stars_7d": 1,
-"span_7d": 7,
-"per_week": 0.7,
-"rel_30d_pct": 0.1,
-"capped": false
-},
 "diodiogod/TTS-Audio-Suite": {
 "stars_now": 1274,
-"stars_30d": 24,
+"stars_30d": 23,
 "span_30d": 30,
 "stars_7d": 4,
 "span_7d": 7,
-"per_week": 5.6,
-"rel_30d_pct": 1.9,
+"per_week": 5.4,
+"rel_30d_pct": 1.8,
+"capped": false
+},
+"kijai/ComfyUI-LivePortraitKJ": {
+"stars_now": 2209,
+"stars_30d": 3,
+"span_30d": 30,
+"stars_7d": 0,
+"span_7d": 7,
+"per_week": 0.7,
+"rel_30d_pct": 0.1,
 "capped": false
 },
 "Artificial-Sweetener/WhiteRabbit": {
@@ -1007,20 +1007,20 @@
 "stars_now": 297,
 "stars_30d": 2,
 "span_30d": 30,
-"stars_7d": 1,
+"stars_7d": 0,
 "span_7d": 7,
 "per_week": 0.5,
 "rel_30d_pct": 0.7,
 "capped": false
 },
 "Windecay/ComfyUI-ReservedVRAM": {
-"stars_now": 451,
-"stars_30d": 2,
+"stars_now": 452,
+"stars_30d": 3,
 "span_30d": 30,
-"stars_7d": 0,
+"stars_7d": 1,
 "span_7d": 7,
-"per_week": 0.5,
-"rel_30d_pct": 0.4,
+"per_week": 0.7,
+"rel_30d_pct": 0.7,
 "capped": false
 },
 "ChangeTheConstants/SeedVarianceEnhancer": {
@@ -1034,13 +1034,13 @@
 "capped": false
 },
 "yawiii/ComfyUI-Prompt-Assistant": {
-"stars_now": 2559,
-"stars_30d": 88,
+"stars_now": 2565,
+"stars_30d": 91,
 "span_30d": 30,
-"stars_7d": 23,
+"stars_7d": 25,
 "span_7d": 7,
-"per_week": 20.5,
-"rel_30d_pct": 3.6,
+"per_week": 21.2,
+"rel_30d_pct": 3.7,
 "capped": false
 },
 "zhangp365/ComfyUI-utils-nodes": {
@@ -1055,11 +1055,11 @@
 },
 "MrForExample/ComfyUI-3D-Pack": {
 "stars_now": 3932,
-"stars_30d": 36,
+"stars_30d": 35,
 "span_30d": 30,
-"stars_7d": 18,
+"stars_7d": 14,
 "span_7d": 7,
-"per_week": 8.4,
+"per_week": 8.2,
 "rel_30d_pct": 0.9,
 "capped": false
 },
@@ -1067,7 +1067,17 @@
 "stars_now": 946,
 "stars_30d": 0,
 "span_30d": 30,
-"stars_7d": 2,
+"stars_7d": 1,
+"span_7d": 7,
+"per_week": 0.0,
+"rel_30d_pct": 0.0,
+"capped": false
+},
+"fearnworks/ComfyUI_FearnworksNodes": {
+"stars_now": 25,
+"stars_30d": 0,
+"span_30d": 30,
+"stars_7d": 0,
 "span_7d": 7,
 "per_week": 0.0,
 "rel_30d_pct": 0.0,
@@ -1083,16 +1093,6 @@
 "rel_30d_pct": -0.7,
 "capped": false
 },
-"fearnworks/ComfyUI_FearnworksNodes": {
-"stars_now": 25,
-"stars_30d": 0,
-"span_30d": 30,
-"stars_7d": 0,
-"span_7d": 7,
-"per_week": 0.0,
-"rel_30d_pct": 0.0,
-"capped": false
-},
 "erosDiffusion/ComfyUI-enricos-nodes": {
 "stars_now": 633,
 "stars_30d": -3,
@@ -1105,32 +1105,32 @@
 },
 "pixaroma/ComfyUI-Pixaroma": {
 "stars_now": 494,
-"stars_30d": 35,
+"stars_30d": 34,
 "span_30d": 30,
 "stars_7d": 5,
 "span_7d": 7,
-"per_week": 8.2,
-"rel_30d_pct": 7.6,
+"per_week": 7.9,
+"rel_30d_pct": 7.4,
 "capped": false
 },
 "AIDC-AI/ComfyUI-Copilot": {
-"stars_now": 5593,
-"stars_30d": 28,
+"stars_now": 5595,
+"stars_30d": 26,
 "span_30d": 30,
-"stars_7d": 6,
+"stars_7d": 5,
 "span_7d": 7,
-"per_week": 6.5,
+"per_week": 6.1,
 "rel_30d_pct": 0.5,
 "capped": false
 },
 "jtydhr88/ComfyUI-qwenmultiangle": {
 "stars_now": 1473,
-"stars_30d": 28,
+"stars_30d": 26,
 "span_30d": 30,
 "stars_7d": 8,
 "span_7d": 7,
-"per_week": 6.5,
-"rel_30d_pct": 1.9,
+"per_week": 6.1,
+"rel_30d_pct": 1.8,
 "capped": false
 },
 "wallen0322/ComfyUI-Wan22FMLF": {
@@ -1143,16 +1143,6 @@
 "rel_30d_pct": -0.2,
 "capped": false
 },
-"EvilBT/ComfyUI_SLK_joy_caption_two": {
-"stars_now": 722,
-"stars_30d": -3,
-"span_30d": 30,
-"stars_7d": -1,
-"span_7d": 7,
-"per_week": -0.7,
-"rel_30d_pct": -0.4,
-"capped": false
-},
 "SLAPaper/ComfyUI-Image-Selector": {
 "stars_now": 108,
 "stars_30d": 0,
@@ -1161,6 +1151,16 @@
 "span_7d": 7,
 "per_week": 0.0,
 "rel_30d_pct": 0.0,
+"capped": false
+},
+"EvilBT/ComfyUI_SLK_joy_caption_two": {
+"stars_now": 722,
+"stars_30d": -3,
+"span_30d": 30,
+"stars_7d": -1,
+"span_7d": 7,
+"per_week": -0.7,
+"rel_30d_pct": -0.4,
 "capped": false
 },
 "Extraltodeus/ComfyUI-AutomaticCFG": {
@@ -1177,7 +1177,7 @@
 "stars_now": 413,
 "stars_30d": 9,
 "span_30d": 30,
-"stars_7d": 2,
+"stars_7d": 1,
 "span_7d": 7,
 "per_week": 2.1,
 "rel_30d_pct": 2.2,
@@ -1185,19 +1185,19 @@
 },
 "darksidewalker/ComfyUI-DaSiWa-Nodes": {
 "stars_now": 239,
-"stars_30d": 68,
+"stars_30d": 67,
 "span_30d": 30,
-"stars_7d": 8,
+"stars_7d": 5,
 "span_7d": 7,
-"per_week": 15.9,
-"rel_30d_pct": 39.8,
+"per_week": 15.6,
+"rel_30d_pct": 39.0,
 "capped": false
 },
 "mcmonkeyprojects/sd-dynamic-thresholding": {
 "stars_now": 1223,
 "stars_30d": -2,
 "span_30d": 30,
-"stars_7d": 0,
+"stars_7d": -1,
 "span_7d": 7,
 "per_week": -0.5,
 "rel_30d_pct": -0.2,
@@ -1214,20 +1214,20 @@
 "capped": false
 },
 "shiimizu/ComfyUI_smZNodes": {
-"stars_now": 337,
-"stars_30d": 1,
+"stars_now": 338,
+"stars_30d": 2,
 "span_30d": 30,
 "stars_7d": 1,
 "span_7d": 7,
-"per_week": 0.2,
-"rel_30d_pct": 0.3,
+"per_week": 0.5,
+"rel_30d_pct": 0.6,
 "capped": false
 },
 "LAOGOU-666/Comfyui_LG_Tools": {
 "stars_now": 378,
 "stars_30d": 5,
 "span_30d": 30,
-"stars_7d": 4,
+"stars_7d": 3,
 "span_7d": 7,
 "per_week": 1.2,
 "rel_30d_pct": 1.3,
@@ -1245,12 +1245,12 @@
 },
 "heshengtao/comfyui_LLM_party": {
 "stars_now": 2396,
-"stars_30d": 11,
+"stars_30d": 10,
 "span_30d": 30,
 "stars_7d": 3,
 "span_7d": 7,
-"per_week": 2.6,
-"rel_30d_pct": 0.5,
+"per_week": 2.3,
+"rel_30d_pct": 0.4,
 "capped": false
 },
 "Miosp/ComfyUI-FBCNN": {
@@ -1273,24 +1273,24 @@
 "rel_30d_pct": -0.3,
 "capped": false
 },
-"huanngzh/ComfyUI-MVAdapter": {
-"stars_now": 479,
-"stars_30d": 5,
+"lbouaraba/comfyui-krea2edit": {
+"stars_now": 804,
+"stars_30d": 56,
 "span_30d": 30,
-"stars_7d": 0,
+"stars_7d": 19,
 "span_7d": 7,
-"per_week": 1.2,
-"rel_30d_pct": 1.1,
+"per_week": 13.1,
+"rel_30d_pct": 7.5,
 "capped": false
 },
-"lbouaraba/comfyui-krea2edit": {
-"stars_now": 802,
-"stars_30d": 57,
+"huanngzh/ComfyUI-MVAdapter": {
+"stars_now": 478,
+"stars_30d": 4,
 "span_30d": 30,
-"stars_7d": 18,
+"stars_7d": -1,
 "span_7d": 7,
-"per_week": 13.3,
-"rel_30d_pct": 7.7,
+"per_week": 0.9,
+"rel_30d_pct": 0.8,
 "capped": false
 },
 "xhiroga/ComfyUI-FramePackWrapper_PlusOne": {
@@ -1304,13 +1304,13 @@
 "capped": false
 },
 "1038lab/ComfyUI-JoyCaption": {
-"stars_now": 338,
-"stars_30d": 7,
+"stars_now": 339,
+"stars_30d": 8,
 "span_30d": 30,
-"stars_7d": 1,
+"stars_7d": 2,
 "span_7d": 7,
-"per_week": 1.6,
-"rel_30d_pct": 2.1,
+"per_week": 1.9,
+"rel_30d_pct": 2.4,
 "capped": false
 },
 "traugdor/ComfyUI-UltimateSDUpscale-GGUF": {
@@ -1325,12 +1325,12 @@
 },
 "MohammadAboulEla/ComfyUI-iTools": {
 "stars_now": 247,
-"stars_30d": 5,
+"stars_30d": 4,
 "span_30d": 30,
 "stars_7d": 0,
 "span_7d": 7,
-"per_week": 1.2,
-"rel_30d_pct": 2.1,
+"per_week": 0.9,
+"rel_30d_pct": 1.6,
 "capped": false
 },
 "MinorBoy/ComfyUI_essentials_mb": {
@@ -1345,22 +1345,22 @@
 },
 "WhatDreamsCost/WhatDreamsCost-ComfyUI": {
 "stars_now": 2105,
-"stars_30d": 12,
+"stars_30d": 11,
 "span_30d": 30,
 "stars_7d": 4,
 "span_7d": 7,
-"per_week": 2.8,
-"rel_30d_pct": 0.6,
+"per_week": 2.6,
+"rel_30d_pct": 0.5,
 "capped": false
 },
 "cardenluo/ComfyUI-Apt_Preset": {
-"stars_now": 371,
-"stars_30d": 10,
+"stars_now": 372,
+"stars_30d": 11,
 "span_30d": 30,
-"stars_7d": 1,
+"stars_7d": 2,
 "span_7d": 7,
-"per_week": 2.3,
-"rel_30d_pct": 2.8,
+"per_week": 2.6,
+"rel_30d_pct": 3.0,
 "capped": false
 },
 "vuongminh1907/ComfyUI_ZenID": {
@@ -1405,22 +1405,32 @@
 },
 "CY-CHENYUE/ComfyUI-Janus-Pro": {
 "stars_now": 649,
-"stars_30d": 1,
+"stars_30d": 0,
 "span_30d": 30,
 "stars_7d": 0,
 "span_7d": 7,
-"per_week": 0.2,
-"rel_30d_pct": 0.2,
+"per_week": 0.0,
+"rel_30d_pct": 0.0,
 "capped": false
 },
 "AIrjen/OneButtonPrompt": {
 "stars_now": 1066,
 "stars_30d": -3,
 "span_30d": 30,
-"stars_7d": -2,
+"stars_7d": -1,
 "span_7d": 7,
 "per_week": -0.7,
 "rel_30d_pct": -0.3,
+"capped": false
+},
+"PlagueKind/ComfyUI-PlagueKind-Nodes": {
+"stars_now": 226,
+"stars_30d": 14,
+"span_30d": 30,
+"stars_7d": 3,
+"span_7d": 7,
+"per_week": 3.3,
+"rel_30d_pct": 6.6,
 "capped": false
 },
 "receyuki/comfyui-prompt-reader-node": {
@@ -1431,16 +1441,6 @@
 "span_7d": 7,
 "per_week": 0.0,
 "rel_30d_pct": 0.0,
-"capped": false
-},
-"PlagueKind/ComfyUI-PlagueKind-Nodes": {
-"stars_now": 224,
-"stars_30d": 12,
-"span_30d": 30,
-"stars_7d": 2,
-"span_7d": 7,
-"per_week": 2.8,
-"rel_30d_pct": 5.7,
 "capped": false
 },
 "traugdor/ComfyUI-quadMoons-nodes": {
@@ -1465,12 +1465,12 @@
 },
 "vslinx/ComfyUI-vslinx-nodes": {
 "stars_now": 27,
-"stars_30d": 0,
+"stars_30d": -1,
 "span_30d": 30,
 "stars_7d": 0,
 "span_7d": 7,
-"per_week": 0.0,
-"rel_30d_pct": 0.0,
+"per_week": -0.2,
+"rel_30d_pct": -3.6,
 "capped": false
 },
 "ussoewwin/ComfyUI-QwenImageLoraLoader": {
@@ -1487,17 +1487,17 @@
 "stars_now": 428,
 "stars_30d": 7,
 "span_30d": 30,
-"stars_7d": 3,
+"stars_7d": 2,
 "span_7d": 7,
 "per_week": 1.6,
 "rel_30d_pct": 1.7,
 "capped": false
 },
 "Enemyx-net/VibeVoice-ComfyUI": {
-"stars_now": 1588,
+"stars_now": 1587,
 "stars_30d": 17,
 "span_30d": 30,
-"stars_7d": 7,
+"stars_7d": 5,
 "span_7d": 7,
 "per_week": 4.0,
 "rel_30d_pct": 1.1,
@@ -1527,7 +1527,7 @@
 "stars_now": 163,
 "stars_30d": 1,
 "span_30d": 30,
-"stars_7d": 1,
+"stars_7d": 0,
 "span_7d": 7,
 "per_week": 0.2,
 "rel_30d_pct": 0.6,
@@ -1553,31 +1553,31 @@
 "rel_30d_pct": -1.3,
 "capped": false
 },
-"11cafe/comfyui-workspace-manager": {
-"stars_now": 1459,
-"stars_30d": 1,
-"span_30d": 30,
-"stars_7d": 0,
-"span_7d": 7,
-"per_week": 0.2,
-"rel_30d_pct": 0.1,
-"capped": false
-},
 "wildminder/ComfyUI-DyPE": {
 "stars_now": 634,
-"stars_30d": 2,
+"stars_30d": 1,
 "span_30d": 30,
 "stars_7d": -1,
 "span_7d": 7,
-"per_week": 0.5,
-"rel_30d_pct": 0.3,
+"per_week": 0.2,
+"rel_30d_pct": 0.2,
+"capped": false
+},
+"11cafe/comfyui-workspace-manager": {
+"stars_now": 1459,
+"stars_30d": 0,
+"span_30d": 30,
+"stars_7d": 0,
+"span_7d": 7,
+"per_week": 0.0,
+"rel_30d_pct": 0.0,
 "capped": false
 },
 "nkchocoai/ComfyUI-SaveImageWithMetaData": {
 "stars_now": 128,
 "stars_30d": -2,
 "span_30d": 30,
-"stars_7d": -1,
+"stars_7d": 0,
 "span_7d": 7,
 "per_week": -0.5,
 "rel_30d_pct": -1.5,
@@ -1654,13 +1654,13 @@
 "capped": false
 },
 "huchenlei/ComfyUI-layerdiffuse": {
-"stars_now": 1768,
-"stars_30d": -3,
+"stars_now": 1769,
+"stars_30d": -2,
 "span_30d": 30,
 "stars_7d": 0,
 "span_7d": 7,
-"per_week": -0.7,
-"rel_30d_pct": -0.2,
+"per_week": -0.5,
+"rel_30d_pct": -0.1,
 "capped": false
 },
 "hayden-cn/ComfyUI-Model-Manager": {
@@ -1697,7 +1697,7 @@
 "stars_now": 121,
 "stars_30d": 0,
 "span_30d": 30,
-"stars_7d": 1,
+"stars_7d": 0,
 "span_7d": 7,
 "per_week": 0.0,
 "rel_30d_pct": 0.0,
@@ -1767,7 +1767,7 @@
 "stars_now": 263,
 "stars_30d": -1,
 "span_30d": 30,
-"stars_7d": -1,
+"stars_7d": 0,
 "span_7d": 7,
 "per_week": -0.2,
 "rel_30d_pct": -0.4,
@@ -1804,30 +1804,30 @@
 "capped": false
 },
 "AHEKOT/ComfyUI_VNCCS": {
-"stars_now": 1811,
-"stars_30d": 88,
+"stars_now": 1812,
+"stars_30d": 87,
 "span_30d": 30,
-"stars_7d": 30,
+"stars_7d": 32,
 "span_7d": 7,
-"per_week": 20.5,
-"rel_30d_pct": 5.1,
+"per_week": 20.3,
+"rel_30d_pct": 5.0,
 "capped": false
 },
 "xmarre/ComfyUI-Spectrum-MiniMax-H3": {
-"stars_now": 728,
-"stars_30d": 23,
+"stars_now": 729,
+"stars_30d": 22,
 "span_30d": 30,
 "stars_7d": 2,
 "span_7d": 7,
-"per_week": 5.4,
-"rel_30d_pct": 3.3,
+"per_week": 5.1,
+"rel_30d_pct": 3.1,
 "capped": false
 },
 "zombieyang/sd-ppp": {
-"stars_now": 2223,
+"stars_now": 2222,
 "stars_30d": 30,
 "span_30d": 30,
-"stars_7d": 7,
+"stars_7d": 6,
 "span_7d": 7,
 "per_week": 7.0,
 "rel_30d_pct": 1.4,
@@ -1857,7 +1857,7 @@
 "stars_now": 142,
 "stars_30d": 8,
 "span_30d": 30,
-"stars_7d": 1,
+"stars_7d": 0,
 "span_7d": 7,
 "per_week": 1.9,
 "rel_30d_pct": 6.0,
@@ -1867,14 +1867,14 @@
 "stars_now": 127,
 "stars_30d": 5,
 "span_30d": 30,
-"stars_7d": 3,
+"stars_7d": 2,
 "span_7d": 7,
 "per_week": 1.2,
 "rel_30d_pct": 4.1,
 "capped": false
 },
 "lihaoyun6/ComfyUI-llama-cpp_vlm": {
-"stars_now": 593,
+"stars_now": 594,
 "stars_30d": 12,
 "span_30d": 30,
 "stars_7d": 1,
@@ -1883,24 +1883,24 @@
 "rel_30d_pct": 2.1,
 "capped": false
 },
+"Larryvrh/ComfyUI-MiniMax-H3-Turbo": {
+"stars_now": 636,
+"stars_30d": 18,
+"span_30d": 30,
+"stars_7d": 9,
+"span_7d": 7,
+"per_week": 4.2,
+"rel_30d_pct": 2.9,
+"capped": false
+},
 "TenStrip/10S-Comfy-nodes": {
-"stars_now": 252,
-"stars_30d": -1,
+"stars_now": 253,
+"stars_30d": 0,
 "span_30d": 30,
 "stars_7d": 1,
 "span_7d": 7,
-"per_week": -0.2,
-"rel_30d_pct": -0.4,
-"capped": false
-},
-"Larryvrh/ComfyUI-MiniMax-H3-Turbo": {
-"stars_now": 634,
-"stars_30d": 16,
-"span_30d": 30,
-"stars_7d": 8,
-"span_7d": 7,
-"per_week": 3.7,
-"rel_30d_pct": 2.6,
+"per_week": 0.0,
+"rel_30d_pct": 0.0,
 "capped": false
 },
 "facok/ComfyUI-TeaCacheHunyuanVideo": {
@@ -1955,12 +1955,12 @@
 },
 "weilin9999/WeiLin-Comfyui-Tools": {
 "stars_now": 567,
-"stars_30d": 16,
+"stars_30d": 13,
 "span_30d": 30,
 "stars_7d": 3,
 "span_7d": 7,
-"per_week": 3.7,
-"rel_30d_pct": 2.9,
+"per_week": 3.0,
+"rel_30d_pct": 2.3,
 "capped": false
 },
 "da2el-ai/D2-nodes-ComfyUI": {
@@ -1984,13 +1984,13 @@
 "capped": false
 },
 "nova452/Rebalance-Pack": {
-"stars_now": 552,
-"stars_30d": 8,
+"stars_now": 554,
+"stars_30d": 10,
 "span_30d": 30,
-"stars_7d": 4,
+"stars_7d": 5,
 "span_7d": 7,
-"per_week": 1.9,
-"rel_30d_pct": 1.5,
+"per_week": 2.3,
+"rel_30d_pct": 1.8,
 "capped": false
 },
 "lrzjason/Comfyui-In-Context-Lora-Utils": {
@@ -2023,16 +2023,6 @@
 "rel_30d_pct": 1.1,
 "capped": false
 },
-"silveroxides/ComfyUI_bitsandbytes_NF4": {
-"stars_now": 44,
-"stars_30d": 0,
-"span_30d": 30,
-"stars_7d": 0,
-"span_7d": 7,
-"per_week": 0.0,
-"rel_30d_pct": 0.0,
-"capped": false
-},
 "newtextdoc1111/ComfyUI-Autocomplete-Plus": {
 "stars_now": 198,
 "stars_30d": 4,
@@ -2041,6 +2031,16 @@
 "span_7d": 7,
 "per_week": 0.9,
 "rel_30d_pct": 2.1,
+"capped": false
+},
+"silveroxides/ComfyUI_bitsandbytes_NF4": {
+"stars_now": 44,
+"stars_30d": 0,
+"span_30d": 30,
+"stars_7d": 0,
+"span_7d": 7,
+"per_week": 0.0,
+"rel_30d_pct": 0.0,
 "capped": false
 },
 "Limitex/ComfyUI-Diffusers": {
@@ -2074,23 +2074,23 @@
 "capped": false
 },
 "mickmumpitz/ComfyUI-Mickmumpitz-Nodes": {
-"stars_now": 58,
-"stars_30d": 3,
+"stars_now": 59,
+"stars_30d": 4,
 "span_30d": 30,
-"stars_7d": 0,
+"stars_7d": 1,
 "span_7d": 7,
-"per_week": 0.7,
-"rel_30d_pct": 5.5,
+"per_week": 0.9,
+"rel_30d_pct": 7.3,
 "capped": false
 },
 "wildminder/ComfyUI-VibeVoice": {
 "stars_now": 614,
-"stars_30d": 5,
+"stars_30d": 3,
 "span_30d": 30,
-"stars_7d": 0,
+"stars_7d": -1,
 "span_7d": 7,
-"per_week": 1.2,
-"rel_30d_pct": 0.8,
+"per_week": 0.7,
+"rel_30d_pct": 0.5,
 "capped": false
 },
 "ussoewwin/ComfyUI-DistorchMemoryManager": {
@@ -2107,10 +2107,20 @@
 "stars_now": 1989,
 "stars_30d": 28,
 "span_30d": 30,
-"stars_7d": 8,
+"stars_7d": 7,
 "span_7d": 7,
 "per_week": 6.5,
 "rel_30d_pct": 1.4,
+"capped": false
+},
+"AHEKOT/ComfyUI_VNCCS_Utils": {
+"stars_now": 1243,
+"stars_30d": 54,
+"span_30d": 30,
+"stars_7d": 9,
+"span_7d": 7,
+"per_week": 12.6,
+"rel_30d_pct": 4.5,
 "capped": false
 },
 "cdb-boop/ComfyUI-Bringing-Old-Photos-Back-to-Life": {
@@ -2121,16 +2131,6 @@
 "span_7d": 7,
 "per_week": 0.0,
 "rel_30d_pct": 0.0,
-"capped": false
-},
-"AHEKOT/ComfyUI_VNCCS_Utils": {
-"stars_now": 1242,
-"stars_30d": 61,
-"span_30d": 30,
-"stars_7d": 8,
-"span_7d": 7,
-"per_week": 14.2,
-"rel_30d_pct": 5.2,
 "capped": false
 },
 "jiandanplus/Comfyui-GLM_Prompt": {
@@ -2204,13 +2204,13 @@
 "capped": false
 },
 "vrgamegirl19/comfyui-vrgamedevgirl": {
-"stars_now": 908,
-"stars_30d": 65,
+"stars_now": 911,
+"stars_30d": 64,
 "span_30d": 30,
 "stars_7d": 12,
 "span_7d": 7,
-"per_week": 15.2,
-"rel_30d_pct": 7.7,
+"per_week": 14.9,
+"rel_30d_pct": 7.6,
 "capped": false
 },
 "regiellis/ComfyUI-EasyColorCorrector": {
@@ -2247,7 +2247,7 @@
 "stars_now": 648,
 "stars_30d": 1,
 "span_30d": 30,
-"stars_7d": 1,
+"stars_7d": 0,
 "span_7d": 7,
 "per_week": 0.2,
 "rel_30d_pct": 0.2,
@@ -2325,12 +2325,12 @@
 },
 "DemonAlone/DemonAlone-nodes-ComfyUI": {
 "stars_now": 6,
-"stars_30d": 0,
+"stars_30d": -1,
 "span_30d": 30,
 "stars_7d": 0,
 "span_7d": 7,
-"per_week": 0.0,
-"rel_30d_pct": 0.0,
+"per_week": -0.2,
+"rel_30d_pct": -14.3,
 "capped": false
 },
 "nosiu/comfyui-instantId-faceswap": {
@@ -2363,16 +2363,6 @@
 "rel_30d_pct": 0.0,
 "capped": false
 },
-"jojkaart/ComfyUI-sampler-lcm-alternative": {
-"stars_now": 144,
-"stars_30d": 0,
-"span_30d": 30,
-"stars_7d": 0,
-"span_7d": 7,
-"per_week": 0.0,
-"rel_30d_pct": 0.0,
-"capped": false
-},
 "phazei/ComfyUI-Prompt-Stash": {
 "stars_now": 69,
 "stars_30d": -1,
@@ -2383,13 +2373,23 @@
 "rel_30d_pct": -1.4,
 "capped": false
 },
-"pydn/ComfyUI-to-Python-Extension": {
-"stars_now": 2395,
-"stars_30d": 2,
+"jojkaart/ComfyUI-sampler-lcm-alternative": {
+"stars_now": 144,
+"stars_30d": 0,
 "span_30d": 30,
-"stars_7d": 2,
+"stars_7d": 0,
 "span_7d": 7,
-"per_week": 0.5,
+"per_week": 0.0,
+"rel_30d_pct": 0.0,
+"capped": false
+},
+"pydn/ComfyUI-to-Python-Extension": {
+"stars_now": 2396,
+"stars_30d": 3,
+"span_30d": 30,
+"stars_7d": 3,
+"span_7d": 7,
+"per_week": 0.7,
 "rel_30d_pct": 0.1,
 "capped": false
 },
@@ -2413,16 +2413,6 @@
 "rel_30d_pct": 6.7,
 "capped": false
 },
-"fairy-root/Flux-Prompt-Generator": {
-"stars_now": 252,
-"stars_30d": 2,
-"span_30d": 30,
-"stars_7d": 0,
-"span_7d": 7,
-"per_week": 0.5,
-"rel_30d_pct": 0.8,
-"capped": false
-},
 "hgabha/WWAA-CustomNodes": {
 "stars_now": 40,
 "stars_30d": 1,
@@ -2431,6 +2421,16 @@
 "span_7d": 7,
 "per_week": 0.2,
 "rel_30d_pct": 2.6,
+"capped": false
+},
+"fairy-root/Flux-Prompt-Generator": {
+"stars_now": 252,
+"stars_30d": 1,
+"span_30d": 30,
+"stars_7d": 0,
+"span_7d": 7,
+"per_week": 0.2,
+"rel_30d_pct": 0.4,
 "capped": false
 },
 "SuperBeastsAI/ComfyUI-SuperBeasts": {
@@ -2443,6 +2443,16 @@
 "rel_30d_pct": -0.5,
 "capped": false
 },
+"AcademiaSD/comfyui_AcademiaSD": {
+"stars_now": 109,
+"stars_30d": 10,
+"span_30d": 30,
+"stars_7d": 2,
+"span_7d": 7,
+"per_week": 2.3,
+"rel_30d_pct": 10.1,
+"capped": false
+},
 "ty0x2333/ComfyUI-Dev-Utils": {
 "stars_now": 198,
 "stars_30d": 0,
@@ -2453,26 +2463,6 @@
 "rel_30d_pct": 0.0,
 "capped": false
 },
-"AcademiaSD/comfyui_AcademiaSD": {
-"stars_now": 109,
-"stars_30d": 12,
-"span_30d": 30,
-"stars_7d": 2,
-"span_7d": 7,
-"per_week": 2.8,
-"rel_30d_pct": 12.4,
-"capped": false
-},
-"hao-ai-lab/FastVideo": {
-"stars_now": 4863,
-"stars_30d": 106,
-"span_30d": 30,
-"stars_7d": 29,
-"span_7d": 7,
-"per_week": 24.7,
-"rel_30d_pct": 2.2,
-"capped": false
-},
 "mobcat40/ComfyUI-PromptChain": {
 "stars_now": 37,
 "stars_30d": 0,
@@ -2481,6 +2471,16 @@
 "span_7d": 7,
 "per_week": 0.0,
 "rel_30d_pct": 0.0,
+"capped": false
+},
+"hao-ai-lab/FastVideo": {
+"stars_now": 4865,
+"stars_30d": 103,
+"span_30d": 30,
+"stars_7d": 26,
+"span_7d": 7,
+"per_week": 24.0,
+"rel_30d_pct": 2.2,
 "capped": false
 },
 "if-ai/ComfyUI-IF_LLM": {
@@ -2514,13 +2514,13 @@
 "capped": false
 },
 "yvann-ba/ComfyUI_Yvann-Nodes": {
-"stars_now": 715,
-"stars_30d": 0,
+"stars_now": 716,
+"stars_30d": 1,
 "span_30d": 30,
-"stars_7d": 1,
+"stars_7d": 2,
 "span_7d": 7,
-"per_week": 0.0,
-"rel_30d_pct": 0.0,
+"per_week": 0.2,
+"rel_30d_pct": 0.1,
 "capped": false
 },
 "WarpedAnimation/ComfyUI-WarpedToolset": {
@@ -2563,6 +2563,16 @@
 "rel_30d_pct": -12.5,
 "capped": false
 },
+"artokun/comfyui-mcp-panel": {
+"stars_now": 145,
+"stars_30d": 12,
+"span_30d": 30,
+"stars_7d": 3,
+"span_7d": 7,
+"per_week": 2.8,
+"rel_30d_pct": 9.0,
+"capped": false
+},
 "VAST-AI-Research/ComfyUI-Tripo": {
 "stars_now": 361,
 "stars_30d": 1,
@@ -2571,16 +2581,6 @@
 "span_7d": 7,
 "per_week": 0.2,
 "rel_30d_pct": 0.3,
-"capped": false
-},
-"artokun/comfyui-mcp-panel": {
-"stars_now": 144,
-"stars_30d": 11,
-"span_30d": 30,
-"stars_7d": 2,
-"span_7d": 7,
-"per_week": 2.6,
-"rel_30d_pct": 8.3,
 "capped": false
 },
 "robertvoy/ComfyUI-Flux-Continuum": {
@@ -2617,7 +2617,7 @@
 "stars_now": 51,
 "stars_30d": -1,
 "span_30d": 30,
-"stars_7d": 1,
+"stars_7d": 0,
 "span_7d": 7,
 "per_week": -0.2,
 "rel_30d_pct": -1.9,
@@ -2697,7 +2697,7 @@
 "stars_now": 97,
 "stars_30d": 1,
 "span_30d": 30,
-"stars_7d": 1,
+"stars_7d": 0,
 "span_7d": 7,
 "per_week": 0.2,
 "rel_30d_pct": 1.0,
@@ -2744,20 +2744,30 @@
 "capped": false
 },
 "ostris/ComfyUI-Krea2-Ostris-Edit": {
-"stars_now": 386,
-"stars_30d": 16,
-"span_30d": 26,
+"stars_now": 387,
+"stars_30d": 17,
+"span_30d": 27,
 "stars_7d": 7,
 "span_7d": 7,
-"per_week": 4.3,
-"rel_30d_pct": 4.3,
+"per_week": 4.4,
+"rel_30d_pct": 4.6,
+"capped": false
+},
+"ausboss/ComfyUI-AusBoss": {
+"stars_now": 158,
+"stars_30d": 13,
+"span_30d": 8,
+"stars_7d": 9,
+"span_7d": 7,
+"per_week": 11.4,
+"rel_30d_pct": 9.0,
 "capped": false
 },
 "billwuhao/ComfyUI_ACE-Step": {
 "stars_now": 253,
 "stars_30d": 1,
 "span_30d": 30,
-"stars_7d": 1,
+"stars_7d": 0,
 "span_7d": 7,
 "per_week": 0.2,
 "rel_30d_pct": 0.4,
@@ -2771,16 +2781,6 @@
 "span_7d": 7,
 "per_week": 0.0,
 "rel_30d_pct": 0.0,
-"capped": false
-},
-"ausboss/ComfyUI-AusBoss": {
-"stars_now": 157,
-"stars_30d": 12,
-"span_30d": 7,
-"stars_7d": 12,
-"span_7d": 7,
-"per_week": 12.0,
-"rel_30d_pct": 8.3,
 "capped": false
 },
 "niknah/quick-connections": {
@@ -2804,13 +2804,13 @@
 "capped": false
 },
 "robertvoy/ComfyUI-Distributed": {
-"stars_now": 658,
-"stars_30d": 15,
+"stars_now": 660,
+"stars_30d": 17,
 "span_30d": 30,
-"stars_7d": 3,
+"stars_7d": 4,
 "span_7d": 7,
-"per_week": 3.5,
-"rel_30d_pct": 2.3,
+"per_week": 4.0,
+"rel_30d_pct": 2.6,
 "capped": false
 },
 "MushroomFleet/DJZ-Nodes": {
@@ -2874,7 +2874,7 @@
 "capped": false
 },
 "aigc-apps/VideoX-Fun": {
-"stars_now": 2348,
+"stars_now": 2349,
 "stars_30d": 30,
 "span_30d": 30,
 "stars_7d": 11,
@@ -2923,6 +2923,16 @@
 "rel_30d_pct": 0.9,
 "capped": false
 },
+"KLL535/ComfyUI_Simple_Qwen3-VL-gguf": {
+"stars_now": 91,
+"stars_30d": -1,
+"span_30d": 22,
+"stars_7d": 0,
+"span_7d": 7,
+"per_week": -0.3,
+"rel_30d_pct": -1.1,
+"capped": false
+},
 "ShammiG/ComfyUI-Simple_Readable_Metadata-SG": {
 "stars_now": 68,
 "stars_30d": 0,
@@ -2933,14 +2943,14 @@
 "rel_30d_pct": 0.0,
 "capped": false
 },
-"KLL535/ComfyUI_Simple_Qwen3-VL-gguf": {
-"stars_now": 91,
-"stars_30d": -1,
-"span_30d": 21,
+"ethanfel/ComfyUI-Krea2TextEncoder": {
+"stars_now": 141,
+"stars_30d": 0,
+"span_30d": 4,
 "stars_7d": 0,
-"span_7d": 7,
-"per_week": -0.3,
-"rel_30d_pct": -1.1,
+"span_7d": 4,
+"per_week": 0.0,
+"rel_30d_pct": 0.0,
 "capped": false
 },
 "syllebra/bilbox-comfyui": {
@@ -2951,16 +2961,6 @@
 "span_7d": 7,
 "per_week": -0.2,
 "rel_30d_pct": -0.7,
-"capped": false
-},
-"ethanfel/ComfyUI-Krea2TextEncoder": {
-"stars_now": 141,
-"stars_30d": 0,
-"span_30d": 3,
-"stars_7d": 0,
-"span_7d": 3,
-"per_week": 0.0,
-"rel_30d_pct": 0.0,
 "capped": false
 },
 "Nuked88/ComfyUI-N-Nodes": {
