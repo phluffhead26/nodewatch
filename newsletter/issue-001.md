@@ -1,34 +1,34 @@
-# NodeWatch Weekly — Issue #1 (2026-11-29)
+# NodeWatch Weekly — Issue #1 (2026-11-30)
 
-*The health report for ComfyUI custom nodes. We track the top 300 node packs (by Comfy Registry downloads) out of 6,726 registered.*
+*The health report for ComfyUI custom nodes. We track the top 300 node packs (by Comfy Registry downloads) out of 6,738 registered.*
 
 ## The big picture
 - **187** of 300 popular packs are **Active** (commit within the last year); **111** look **stale**, and **107** haven't had a commit in over a year (stale), and **59** active packs are *Quiet* (6–12 months without a commit).
 - In the **top 50**, 10 are stale (no commit in 12+ months), including household names:
-  - **ComfyUI_essentials** (#7, 3,188,192 downloads, 1218 ★) — last commit 2025-04-14
-  - **ComfyUI-Crystools** (#10, 2,545,974 downloads, 2043 ★) — last commit 2025-10-26
-  - **ComfyUI_IPAdapter_plus** (#20, 1,652,432 downloads, 6196 ★) — last commit 2025-04-14
-  - **ComfyUI-mxToolkit** (#21, 1,267,283 downloads, 321 ★) — last commit 2025-05-07
-  - **Derfuu_ComfyUI_ModdedNodes** (#36, 799,389 downloads, 456 ★) — last commit 2024-06-22
-  - **ControlAltAI_Nodes** (#39, 717,949 downloads, 211 ★) — last commit 2025-06-05
-  - **ComfyUI-WD14-Tagger** (#42, 631,842 downloads, 1272 ★) — last commit 2025-07-11
-  - **ComfyUI-TeaCache** (#43, 624,566 downloads, 1095 ★) — last commit 2025-07-12
+  - **ComfyUI_essentials** (#7, 3,190,873 downloads, 1218 ★) — last commit 2025-04-14
+  - **ComfyUI-Crystools** (#10, 2,549,752 downloads, 2043 ★) — last commit 2025-10-26
+  - **ComfyUI_IPAdapter_plus** (#20, 1,654,144 downloads, 6196 ★) — last commit 2025-04-14
+  - **ComfyUI-mxToolkit** (#21, 1,268,276 downloads, 321 ★) — last commit 2025-05-07
+  - **Derfuu_ComfyUI_ModdedNodes** (#36, 799,991 downloads, 456 ★) — last commit 2024-06-22
+  - **ControlAltAI_Nodes** (#39, 718,567 downloads, 211 ★) — last commit 2025-06-05
+  - **ComfyUI-WD14-Tagger** (#42, 632,412 downloads, 1272 ★) — last commit 2025-07-11
+  - **ComfyUI-TeaCache** (#43, 624,713 downloads, 1095 ★) — last commit 2025-07-12
 - Only **13** of 300 declare a `requires-comfyui` range in pyproject.toml — so version compatibility is mostly guesswork for users.
-- **32** packs shipped commits this week; **20** published a new registry release.
+- **27** packs shipped commits this week; **18** published a new registry release.
 
 ## 📈 Error spikes (worth checking recent issues)
 - **ComfyUI-DaSiWa-Nodes** — 3 error-titled issues in last 30 days vs 1.17/month baseline; 1.96 per 100K downloads — worth checking recent issues. Recent reports: [Hi-Res Regenerate crashes in `refinement_memory_budget()` when loaded-model list](https://github.com/darksidewalker/ComfyUI-DaSiWa-Nodes/issues/99); [MinimaxH3 Continuity - segment decode error](https://github.com/darksidewalker/ComfyUI-DaSiWa-Nodes/issues/98); [Continuity with REF2VA timeline audio reference fails: shape mismatch in audio r](https://github.com/darksidewalker/ComfyUI-DaSiWa-Nodes/issues/94)
-- **AusBoss** — 5 error-titled issues in last 30 days vs 0.5/month baseline; 10.95 per 100K downloads — worth checking recent issues. Recent reports: [ComfyUI release: the pack's nightly check fails](https://github.com/ausboss/ComfyUI-AusBoss/issues/391); [Import fails on Python 3.10 (`No module named 'tomllib'`)](https://github.com/ausboss/ComfyUI-AusBoss/issues/387); [Krea2 Inpaint Masked Workflow tone match not working](https://github.com/ausboss/ComfyUI-AusBoss/issues/361)
+- **AusBoss** — 5 error-titled issues in last 30 days vs 0.5/month baseline; 10.73 per 100K downloads — worth checking recent issues. Recent reports: [ComfyUI release: the pack's nightly check fails](https://github.com/ausboss/ComfyUI-AusBoss/issues/391); [Import fails on Python 3.10 (`No module named 'tomllib'`)](https://github.com/ausboss/ComfyUI-AusBoss/issues/387); [Krea2 Inpaint Masked Workflow tone match not working](https://github.com/ausboss/ComfyUI-AusBoss/issues/361)
 
 ## 🔥 Rising this week
-- **FastVideo** — +103 stars in 30 days
-- **Prompt Assistant** — +91 stars in 30 days
-- **VNCCS - Visual Novel Character Creation Suite** — +87 stars in 30 days
-- **rgthree-comfy** — +83 stars in 30 days
-- **ComfyUI-Lora-Manager** — +83 stars in 30 days
-- **ComfyUI-GGUF** — +82 stars in 30 days
-- **ComfyUI-KJNodes** — +78 stars in 30 days
-- **ComfyUI-DaSiWa-Nodes** — +67 stars in 30 days
+- **FastVideo** — +100 stars in 30 days
+- **Prompt Assistant** — +92 stars in 30 days
+- **ComfyUI-GGUF** — +85 stars in 30 days
+- **VNCCS - Visual Novel Character Creation Suite** — +85 stars in 30 days
+- **ComfyUI-Lora-Manager** — +84 stars in 30 days
+- **rgthree-comfy** — +79 stars in 30 days
+- **ComfyUI-KJNodes** — +75 stars in 30 days
+- **ComfyUI-DaSiWa-Nodes** — +68 stars in 30 days
 
 ## 🍴 Active forks of stale packs (suggestions, not endorsements)
 - **ComfyUI-GGUF** → [molbal/ComfyUI-GGUF](https://github.com/molbal/ComfyUI-GGUF): 126 commits ahead, last commit 2026-11-16
@@ -39,9 +39,9 @@
 - **ComfyUI_BiRefNet_ll** → [set-soft/ComfyUI-RemoveBackground_SET](https://github.com/set-soft/ComfyUI-RemoveBackground_SET): 259 commits ahead, last commit 2025-10-27
 
 ## 🚀 Fresh releases this week
+- **ComfyUI-PlagueKind-Nodes** v1.6.10 (2026-11-30)
 - **VRGameDevGirl Custom Nodes** v10.0.11 (2026-11-28)
 - **ComfyUI-ppm** v1.1.27 (2026-11-28)
-- **ComfyUI-PlagueKind-Nodes** v1.6.8 (2026-11-27)
 - **Mickmumpitz-Nodes** v1.6.1 (2026-11-27)
 - **ComfyUI-DaSiWa-Nodes** v0.5.64 (2026-11-27)
 - **ComfyUI-KikoTools** v1.11.2 (2026-11-27)
