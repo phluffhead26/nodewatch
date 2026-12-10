@@ -4458,7 +4458,7 @@
 ]
 },
 "phazei/ComfyUI-HunyuanVideo-Foley": {
-"scanned": "2026-12-03T07:27:23.863607+00:00",
+"scanned": "2026-12-10T22:51:00.793946+00:00",
 "forks_listed": 6,
 "candidates": 0,
 "active": []
@@ -4476,8 +4476,8 @@
 "active": []
 },
 "ltdrdata/was-node-suite-comfyui": {
-"scanned": "2026-12-03T07:27:23.863607+00:00",
-"forks_listed": 42,
+"scanned": "2026-12-10T22:51:00.793946+00:00",
+"forks_listed": 41,
 "candidates": 9,
 "active": [
 {
@@ -4488,19 +4488,19 @@
 "behind": 6,
 "last_commit": "2026-11-11T07:45:44Z",
 "stars": 1,
-"score": 111.8,
+"score": 111.4,
 "last_title": "fix: address PR review feedback for JPEG workflow support"
 },
 {
 "repo": "FurkanGozukara/was-node-suite-comfyui",
 "url": "https://github.com/FurkanGozukara/was-node-suite-comfyui",
 "branch": "main",
-"ahead": 1,
+"ahead": 2,
 "behind": 0,
-"last_commit": "2026-08-19T01:06:54Z",
+"last_commit": "2026-12-03T20:03:15Z",
 "stars": 0,
-"score": 6.1,
-"last_title": "Detect system FFmpeg automatically"
+"score": 13.6,
+"last_title": "Replace the dead hits.seeyoufarm.com counter with a working hits.sh counter"
 },
 {
 "repo": "Mandrakia/was-node-suite-comfyui",
@@ -4510,7 +4510,7 @@
 "behind": 0,
 "last_commit": "2026-08-11T09:12:35Z",
 "stars": 0,
-"score": 5.7,
+"score": 5.3,
 "last_title": "Pin rembg<2.0.70 to keep numba resolvable on Python 3.12"
 }
 ]
