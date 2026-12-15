@@ -1468,20 +1468,6 @@
 ],
 "readme": true
 },
-"comfyui-utils-nodes": {
-"functions": [
-"Video",
-"Face & portrait",
-"Masking & segmentation",
-"Image editing & inpainting",
-"Workflow utilities & UI"
-],
-"models": [
-"Wan"
-],
-"topics": [],
-"readme": true
-},
 "ComfyUI-Pixaroma": {
 "functions": [
 "Video",
@@ -1497,6 +1483,20 @@
 "topics": [
 "comfyui-nodes"
 ],
+"readme": true
+},
+"comfyui-utils-nodes": {
+"functions": [
+"Video",
+"Face & portrait",
+"Masking & segmentation",
+"Image editing & inpainting",
+"Workflow utilities & UI"
+],
+"models": [
+"Wan"
+],
+"topics": [],
 "readme": true
 },
 "ComfyUI-3D-Pack": {
@@ -1884,19 +1884,6 @@
 "topics": [],
 "readme": true
 },
-"comfyui_essentials_mb": {
-"functions": [
-"ControlNet & conditioning",
-"Masking & segmentation",
-"Samplers & schedulers",
-"Workflow utilities & UI"
-],
-"models": [
-"Generic / any"
-],
-"topics": [],
-"readme": true
-},
 "plaguekind-nodes": {
 "functions": [
 "Video",
@@ -1921,6 +1908,19 @@
 "h3",
 "minimax-h3"
 ],
+"readme": true
+},
+"comfyui_essentials_mb": {
+"functions": [
+"ControlNet & conditioning",
+"Masking & segmentation",
+"Samplers & schedulers",
+"Workflow utilities & UI"
+],
+"models": [
+"Generic / any"
+],
+"topics": [],
 "readme": true
 },
 "ComfyUI-Apt_Preset": {
@@ -2494,6 +2494,17 @@
 "topics": [],
 "readme": true
 },
+"vnccs": {
+"functions": [
+"Face & portrait"
+],
+"models": [
+"SDXL",
+"Qwen-Image"
+],
+"topics": [],
+"readme": true
+},
 "comfyui-depthcrafter-nodes": {
 "functions": [
 "Video",
@@ -2502,17 +2513,6 @@
 ],
 "models": [
 "Generic / any"
-],
-"topics": [],
-"readme": true
-},
-"vnccs": {
-"functions": [
-"Face & portrait"
-],
-"models": [
-"SDXL",
-"Qwen-Image"
 ],
 "topics": [],
 "readme": true
@@ -2852,16 +2852,6 @@
 "topics": [],
 "readme": true
 },
-"ComfyUI_bnb_nf4_fp4_Loaders": {
-"functions": [
-"Loaders, quantization & speed"
-],
-"models": [
-"Flux"
-],
-"topics": [],
-"readme": true
-},
 "comfyui-vrgamedevgirl": {
 "functions": [
 "Video",
@@ -2870,6 +2860,16 @@
 ],
 "models": [
 "LTX-Video"
+],
+"topics": [],
+"readme": true
+},
+"ComfyUI_bnb_nf4_fp4_Loaders": {
+"functions": [
+"Loaders, quantization & speed"
+],
+"models": [
+"Flux"
 ],
 "topics": [],
 "readme": true
@@ -2899,16 +2899,6 @@
 "topics": [],
 "readme": true
 },
-"comfyui-diffusers": {
-"functions": [
-"Samplers & schedulers"
-],
-"models": [
-"Generic / any"
-],
-"topics": [],
-"readme": true
-},
 "ComfyUI-DistorchMemoryManager": {
 "functions": [
 "Upscaling",
@@ -2921,6 +2911,16 @@
 "SDXL",
 "Flux",
 "Qwen-Image"
+],
+"topics": [],
+"readme": true
+},
+"comfyui-diffusers": {
+"functions": [
+"Samplers & schedulers"
+],
+"models": [
+"Generic / any"
 ],
 "topics": [],
 "readme": true
@@ -2960,6 +2960,18 @@
 ],
 "readme": true
 },
+"comfyui-easy-sam3": {
+"functions": [
+"Video",
+"Masking & segmentation",
+"Text, LLM & prompting"
+],
+"models": [
+"Generic / any"
+],
+"topics": [],
+"readme": true
+},
 "bringing-old-photos-back-to-life": {
 "functions": [
 "Face & portrait"
@@ -2972,18 +2984,6 @@
 "comfyui-nodes",
 "image"
 ],
-"readme": true
-},
-"comfyui-easy-sam3": {
-"functions": [
-"Video",
-"Masking & segmentation",
-"Text, LLM & prompting"
-],
-"models": [
-"Generic / any"
-],
-"topics": [],
 "readme": true
 },
 "kikotools": {
@@ -3003,9 +3003,9 @@
 ],
 "readme": true
 },
-"glm_prompt": {
+"comfyui-textonsegs": {
 "functions": [
-"Text, LLM & prompting"
+"Workflow utilities & UI"
 ],
 "models": [
 "Generic / any"
@@ -3013,9 +3013,9 @@
 "topics": [],
 "readme": true
 },
-"comfyui-textonsegs": {
+"glm_prompt": {
 "functions": [
-"Workflow utilities & UI"
+"Text, LLM & prompting"
 ],
 "models": [
 "Generic / any"
@@ -3381,19 +3381,6 @@
 ],
 "readme": true
 },
-"comfyui-supernodes": {
-"functions": [
-"Video",
-"Masking & segmentation",
-"Samplers & schedulers",
-"Workflow utilities & UI"
-],
-"models": [
-"Generic / any"
-],
-"topics": [],
-"readme": true
-},
 "comfyui-agent-panel": {
 "functions": [
 "Text, LLM & prompting",
@@ -3426,6 +3413,19 @@
 ],
 "readme": true
 },
+"comfyui-supernodes": {
+"functions": [
+"Video",
+"Masking & segmentation",
+"Samplers & schedulers",
+"Workflow utilities & UI"
+],
+"models": [
+"Generic / any"
+],
+"topics": [],
+"readme": true
+},
 "wwaa-customnodes": {
 "functions": [
 "Upscaling",
@@ -3450,16 +3450,6 @@
 "topics": [],
 "readme": true
 },
-"flux-prompt-generator": {
-"functions": [
-"Text, LLM & prompting"
-],
-"models": [
-"Flux"
-],
-"topics": [],
-"readme": true
-},
 "fastvideo": {
 "functions": [
 "Video"
@@ -3475,6 +3465,16 @@
 "inference",
 "post-training"
 ],
+"readme": true
+},
+"flux-prompt-generator": {
+"functions": [
+"Text, LLM & prompting"
+],
+"models": [
+"Flux"
+],
+"topics": [],
 "readme": true
 },
 "comfyui-dev-utils": {
@@ -4059,19 +4059,6 @@
 "topics": [],
 "readme": true
 },
-"comfyui_bmab": {
-"functions": [
-"Upscaling",
-"ControlNet & conditioning",
-"Face & portrait",
-"Image editing & inpainting"
-],
-"models": [
-"Generic / any"
-],
-"topics": [],
-"readme": true
-},
 "layerforge": {
 "functions": [
 "Face & portrait",
@@ -4088,6 +4075,19 @@
 "birefnet",
 "canvas"
 ],
+"readme": true
+},
+"comfyui_bmab": {
+"functions": [
+"Upscaling",
+"ControlNet & conditioning",
+"Face & portrait",
+"Image editing & inpainting"
+],
+"models": [
+"Generic / any"
+],
+"topics": [],
 "readme": true
 },
 "bilbox-comfyui": {
