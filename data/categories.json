@@ -1499,6 +1499,16 @@
 "topics": [],
 "readme": true
 },
+"comfyui_fearnworksnodes": {
+"functions": [
+"Workflow utilities & UI"
+],
+"models": [
+"Generic / any"
+],
+"topics": [],
+"readme": true
+},
 "ComfyUI-3D-Pack": {
 "functions": [
 "Upscaling",
@@ -1514,16 +1524,6 @@
 "comfyui",
 "machine-learning"
 ],
-"readme": true
-},
-"comfyui_fearnworksnodes": {
-"functions": [
-"Workflow utilities & UI"
-],
-"models": [
-"Generic / any"
-],
-"topics": [],
 "readme": true
 },
 "comfyui-brushnet": {
@@ -2840,18 +2840,6 @@
 "topics": [],
 "readme": true
 },
-"comfyui-in-context-lora-utils": {
-"functions": [
-"LoRA management",
-"Masking & segmentation",
-"Workflow utilities & UI"
-],
-"models": [
-"Flux"
-],
-"topics": [],
-"readme": true
-},
 "comfyui-vrgamedevgirl": {
 "functions": [
 "Video",
@@ -2860,6 +2848,18 @@
 ],
 "models": [
 "LTX-Video"
+],
+"topics": [],
+"readme": true
+},
+"comfyui-in-context-lora-utils": {
+"functions": [
+"LoRA management",
+"Masking & segmentation",
+"Workflow utilities & UI"
+],
+"models": [
+"Flux"
 ],
 "topics": [],
 "readme": true
@@ -3305,16 +3305,6 @@
 "topics": [],
 "readme": true
 },
-"comfyui-sampler-lcm-alternative": {
-"functions": [
-"Samplers & schedulers"
-],
-"models": [
-"Generic / any"
-],
-"topics": [],
-"readme": true
-},
 "comfyui-agent-panel": {
 "functions": [
 "Text, LLM & prompting",
@@ -3345,6 +3335,16 @@
 "ollama",
 "self-hosted"
 ],
+"readme": true
+},
+"comfyui-sampler-lcm-alternative": {
+"functions": [
+"Samplers & schedulers"
+],
+"models": [
+"Generic / any"
+],
+"topics": [],
 "readme": true
 },
 "comfyui-to-python-extension": {
@@ -3645,6 +3645,19 @@
 "topics": [],
 "readme": true
 },
+"comfyui-krea2-ostris-edit": {
+"functions": [
+"ControlNet & conditioning",
+"LoRA management",
+"Text, LLM & prompting",
+"Workflow utilities & UI"
+],
+"models": [
+"Generic / any"
+],
+"topics": [],
+"readme": true
+},
 "comfyui_soze": {
 "functions": [
 "Video"
@@ -3664,19 +3677,6 @@
 ],
 "topics": [],
 "readme": false
-},
-"comfyui-krea2-ostris-edit": {
-"functions": [
-"ControlNet & conditioning",
-"LoRA management",
-"Text, LLM & prompting",
-"Workflow utilities & UI"
-],
-"models": [
-"Generic / any"
-],
-"topics": [],
-"readme": true
 },
 "ComfyUI_Custom_Switch": {
 "functions": [
