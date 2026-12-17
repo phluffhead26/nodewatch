@@ -29,7 +29,7 @@
 ]
 },
 "pythongosssss/ComfyUI-Custom-Scripts": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
+"scanned": "2026-12-17T13:12:52.446692+00:00",
 "forks_listed": 151,
 "candidates": 24,
 "active": [
@@ -41,14 +41,14 @@
 "behind": 0,
 "last_commit": "2026-12-03T07:10:28Z",
 "stars": 0,
-"score": 11.7,
+"score": 11.2,
 "last_title": "Fix workflow image export: clipped content, missing nodes, transparent bottom"
 }
 ]
 },
 "cubiq/ComfyUI_essentials": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
-"forks_listed": 184,
+"scanned": "2026-12-17T13:12:52.446692+00:00",
+"forks_listed": 183,
 "candidates": 29,
 "active": [
 {
@@ -98,20 +98,20 @@
 ]
 },
 "city96/ComfyUI-GGUF": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
-"forks_listed": 171,
+"scanned": "2026-12-17T13:12:52.446692+00:00",
+"forks_listed": 172,
 "candidates": 57,
 "active": [
 {
 "repo": "molbal/ComfyUI-GGUF",
 "url": "https://github.com/molbal/ComfyUI-GGUF",
 "branch": "main",
-"ahead": 134,
+"ahead": 135,
 "behind": 0,
-"last_commit": "2026-12-09T20:19:53Z",
-"stars": 116,
-"score": 130.6,
-"last_title": "Merge pull request #45 from molbal/feature/add-ideogram-4.6-support"
+"last_commit": "2026-12-09T21:15:32Z",
+"stars": 117,
+"score": 130.3,
+"last_title": "Update pyproject.toml"
 },
 {
 "repo": "ChrisColeTech/ComfyUI-GGUF-Loader",
@@ -120,8 +120,8 @@
 "ahead": 167,
 "behind": 0,
 "last_commit": "2026-10-22T19:33:40Z",
-"stars": 36,
-"score": 123.0,
+"stars": 37,
+"score": 122.7,
 "last_title": "2.21.0: port OmniVoice loader and short/long TTS nodes"
 },
 {
@@ -132,7 +132,7 @@
 "behind": 0,
 "last_commit": "2026-08-08T22:29:58Z",
 "stars": 11,
-"score": 106.0,
+"score": 105.5,
 "last_title": "Fix MiniMax H3 GGUF loading"
 },
 {
@@ -142,8 +142,8 @@
 "ahead": 8,
 "behind": 0,
 "last_commit": "2026-11-12T17:05:27Z",
-"stars": 267,
-"score": 48.7,
+"stars": 271,
+"score": 48.4,
 "last_title": "feat: add Qwen3.5 GGUF text encoder support"
 },
 {
@@ -154,15 +154,15 @@
 "behind": 0,
 "last_commit": "2026-10-08T13:58:13Z",
 "stars": 24,
-"score": 48.5,
+"score": 48.1,
 "last_title": "Add ComfyUI 0.39 Linear input_act compatibility"
 }
 ]
 },
 "crystian/ComfyUI-Crystools": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
-"forks_listed": 160,
-"candidates": 37,
+"scanned": "2026-12-17T13:12:52.446692+00:00",
+"forks_listed": 163,
+"candidates": 39,
 "active": [
 {
 "repo": "576576/ComfyUI-UsageMonitor",
@@ -172,7 +172,7 @@
 "behind": 0,
 "last_commit": "2026-08-17T06:50:28Z",
 "stars": 3,
-"score": 79.7,
+"score": 79.2,
 "last_title": "Update actual images"
 },
 {
@@ -183,7 +183,7 @@
 "behind": 0,
 "last_commit": "2026-09-04T17:06:36Z",
 "stars": 2,
-"score": 43.4,
+"score": 43.0,
 "last_title": "1.28.0"
 },
 {
@@ -194,19 +194,8 @@
 "behind": 0,
 "last_commit": "2026-08-22T08:23:50Z",
 "stars": 3,
-"score": 19.9,
+"score": 19.5,
 "last_title": "Fix GPU monitoring recovery and metadata warning"
-},
-{
-"repo": "fraudrice/ComfyUI-Crystools",
-"url": "https://github.com/fraudrice/ComfyUI-Crystools",
-"branch": "main",
-"ahead": 6,
-"behind": 0,
-"last_commit": "2026-10-29T14:55:10Z",
-"stars": 0,
-"score": 19.7,
-"last_title": "Depend on nvidia-ml-py instead of the deprecated pynvml package"
 },
 {
 "repo": "ProOrNoob/ComfyUI-Crystools",
@@ -313,7 +302,7 @@
 ]
 },
 "cubiq/ComfyUI_IPAdapter_plus": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
+"scanned": "2026-12-17T13:12:52.446692+00:00",
 "forks_listed": 184,
 "candidates": 13,
 "active": [
@@ -336,7 +325,7 @@
 "behind": 0,
 "last_commit": "2026-10-27T20:22:19Z",
 "stars": 0,
-"score": 17.6,
+"score": 17.2,
 "last_title": "Add median reference embedding combination"
 },
 {
@@ -347,15 +336,15 @@
 "behind": 0,
 "last_commit": "2026-12-08T21:45:30Z",
 "stars": 0,
-"score": 12.0,
+"score": 11.6,
 "last_title": "Created using Colab"
 }
 ]
 },
 "Smirnov75/ComfyUI-mxToolkit": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
-"forks_listed": 32,
-"candidates": 7,
+"scanned": "2026-12-17T13:12:52.446692+00:00",
+"forks_listed": 34,
+"candidates": 8,
 "active": [
 {
 "repo": "lihaoyun6/ComfyUI-mxToolkit",
@@ -369,6 +358,17 @@
 "last_title": "remove some nodes"
 },
 {
+"repo": "wkdtjs/ComfyUI-mxToolkit-Node-2.0",
+"url": "https://github.com/wkdtjs/ComfyUI-mxToolkit-Node-2.0",
+"branch": "main",
+"ahead": 2,
+"behind": 0,
+"last_commit": "2026-12-10T22:21:41Z",
+"stars": 0,
+"score": 13.7,
+"last_title": "bug fix"
+},
+{
 "repo": "ordercomplete/ComfyUI-mxToolkit",
 "url": "https://github.com/ordercomplete/ComfyUI-mxToolkit",
 "branch": "main",
@@ -376,7 +376,7 @@
 "behind": 0,
 "last_commit": "2026-08-04T14:19:47Z",
 "stars": 0,
-"score": 4.9,
+"score": 4.6,
 "last_title": "Add locale files"
 },
 {
@@ -466,9 +466,9 @@
 ]
 },
 "jags111/efficiency-nodes-comfyui": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
-"forks_listed": 163,
-"candidates": 14,
+"scanned": "2026-12-17T13:12:52.446692+00:00",
+"forks_listed": 164,
+"candidates": 15,
 "active": [
 {
 "repo": "NaviVoid/efficiency-nodes-comfyui",
@@ -478,7 +478,7 @@
 "behind": 0,
 "last_commit": "2026-10-22T09:11:06Z",
 "stars": 0,
-"score": 73.3,
+"score": 72.9,
 "last_title": "add hires fix info when image save"
 },
 {
@@ -489,7 +489,7 @@
 "behind": 0,
 "last_commit": "2026-08-12T10:25:40Z",
 "stars": 1,
-"score": 8.4,
+"score": 7.9,
 "last_title": "Add modern diffusion-model LoRA XY workflow"
 }
 ]
@@ -546,13 +546,13 @@
 ]
 },
 "sipherxyz/comfyui-art-venture": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
-"forks_listed": 75,
-"candidates": 6,
+"scanned": "2026-12-17T13:12:52.446692+00:00",
+"forks_listed": 77,
+"candidates": 7,
 "active": []
 },
 "Derfuu/Derfuu_ComfyUI_ModdedNodes": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
+"scanned": "2026-12-17T13:12:52.446692+00:00",
 "forks_listed": 60,
 "candidates": 9,
 "active": [
@@ -581,19 +581,19 @@
 ]
 },
 "aria1th/ComfyUI-LogicUtils": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
+"scanned": "2026-12-17T13:12:52.446692+00:00",
 "forks_listed": 23,
 "candidates": 3,
 "active": []
 },
 "gseth/ControlAltAI-Nodes": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
+"scanned": "2026-12-17T13:12:52.446692+00:00",
 "forks_listed": 19,
 "candidates": 4,
 "active": []
 },
 "welltop-cn/ComfyUI-TeaCache": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
+"scanned": "2026-12-17T13:12:52.446692+00:00",
 "forks_listed": 64,
 "candidates": 20,
 "active": [
@@ -605,7 +605,7 @@
 "behind": 0,
 "last_commit": "2026-09-20T15:09:25Z",
 "stars": 0,
-"score": 105.6,
+"score": 105.2,
 "last_title": "presets: rebuild anima_presets.json with the current pipeline"
 },
 {
@@ -633,8 +633,8 @@
 ]
 },
 "pythongosssss/ComfyUI-WD14-Tagger": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
-"forks_listed": 115,
+"scanned": "2026-12-17T13:12:52.446692+00:00",
+"forks_listed": 117,
 "candidates": 19,
 "active": [
 {
@@ -644,8 +644,8 @@
 "ahead": 58,
 "behind": 0,
 "last_commit": "2026-10-07T15:31:00Z",
-"stars": 30,
-"score": 121.4,
+"stars": 31,
+"score": 121.1,
 "last_title": "Update README with usage guide, model notes and troubleshooting"
 },
 {
@@ -656,7 +656,7 @@
 "behind": 0,
 "last_commit": "2026-08-07T12:53:21Z",
 "stars": 0,
-"score": 17.1,
+"score": 16.7,
 "last_title": "Rename the cache helpers off a name the web route already owns"
 },
 {
@@ -667,7 +667,7 @@
 "behind": 0,
 "last_commit": "2026-08-13T03:52:16Z",
 "stars": 0,
-"score": 11.4,
+"score": 11.0,
 "last_title": "\u30bf\u30b0\u306e\u512a\u5148\u9806\u4f4d\u3092\u5909\u3048\u308b\u3088\u3046\u306b\u4fee\u6b63"
 },
 {
@@ -695,7 +695,7 @@
 ]
 },
 "LAOGOU-666/Comfyui-Memory_Cleanup": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
+"scanned": "2026-12-17T13:12:52.446692+00:00",
 "forks_listed": 22,
 "candidates": 6,
 "active": [
@@ -707,7 +707,7 @@
 "behind": 0,
 "last_commit": "2026-08-03T03:10:24Z",
 "stars": 0,
-"score": 8.9,
+"score": 8.4,
 "last_title": "Merge branch 'main' of https://github.com/momosh106415-art/Comfyui-Memory_Cleanup"
 },
 {
@@ -724,8 +724,8 @@
 ]
 },
 "stavsap/comfyui-ollama": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
-"forks_listed": 94,
+"scanned": "2026-12-17T13:12:52.446692+00:00",
+"forks_listed": 95,
 "candidates": 17,
 "active": [
 {
@@ -736,7 +736,7 @@
 "behind": 0,
 "last_commit": "2026-09-13T17:35:51Z",
 "stars": 0,
-"score": 49.2,
+"score": 48.8,
 "last_title": "Merge upstream main with VTS provider extensions"
 },
 {
@@ -747,7 +747,7 @@
 "behind": 0,
 "last_commit": "2026-12-06T10:48:02Z",
 "stars": 0,
-"score": 29.8,
+"score": 29.4,
 "last_title": "Reconcile workstation Phoenix tracing with trusted capture (#9)"
 },
 {
@@ -758,8 +758,19 @@
 "behind": 0,
 "last_commit": "2026-10-10T13:27:57Z",
 "stars": 2,
-"score": 17.4,
+"score": 17.0,
 "last_title": "fix: use relative URLs so the extension works when served under a subpath"
+},
+{
+"repo": "scofano/comfyui-ollama-fixed",
+"url": "https://github.com/scofano/comfyui-ollama-fixed",
+"branch": "main",
+"ahead": 2,
+"behind": 0,
+"last_commit": "2026-06-17T15:17:40Z",
+"stars": 2,
+"score": 8.8,
+"last_title": "Update ollama dependency in requirements.txt"
 },
 {
 "repo": "cold-hand/comfyui-ollama",
@@ -769,24 +780,13 @@
 "behind": 0,
 "last_commit": "2026-10-18T07:47:46Z",
 "stars": 0,
-"score": 9.1,
-"last_title": "Fix thinking-model leaks into result and missing context on cloud models"
-},
-{
-"repo": "ericsmallw/comfyui-ollama",
-"url": "https://github.com/ericsmallw/comfyui-ollama",
-"branch": "main",
-"ahead": 1,
-"behind": 0,
-"last_commit": "2026-10-18T07:47:46Z",
-"stars": 0,
-"score": 9.1,
+"score": 8.7,
 "last_title": "Fix thinking-model leaks into result and missing context on cloud models"
 }
 ]
 },
 "PowerHouseMan/ComfyUI-AdvancedLivePortrait": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
+"scanned": "2026-12-17T13:12:52.446692+00:00",
 "forks_listed": 119,
 "candidates": 39,
 "active": [
@@ -819,8 +819,8 @@
 "ahead": 6,
 "behind": 0,
 "last_commit": "2026-10-19T03:12:45Z",
-"stars": 4,
-"score": 26.1,
+"stars": 5,
+"score": 26.5,
 "last_title": "Remove duplicate content in README.md"
 },
 {
@@ -837,7 +837,7 @@
 ]
 },
 "kijai/ComfyUI-segment-anything-2": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
+"scanned": "2026-12-17T13:12:52.446692+00:00",
 "forks_listed": 87,
 "candidates": 13,
 "active": [
@@ -853,17 +853,6 @@
 "last_title": "remove log"
 },
 {
-"repo": "Venokos/ComfyUI-segment-anything-2",
-"url": "https://github.com/Venokos/ComfyUI-segment-anything-2",
-"branch": "main",
-"ahead": 1,
-"behind": 0,
-"last_commit": "2026-08-27T15:27:09Z",
-"stars": 0,
-"score": 6.2,
-"last_title": "correct downloade to downloaded"
-},
-{
 "repo": "qazljlj/ComfyUI-segment-anything-2",
 "url": "https://github.com/qazljlj/ComfyUI-segment-anything-2",
 "branch": "main",
@@ -873,11 +862,22 @@
 "stars": 0,
 "score": 6.0,
 "last_title": "1"
+},
+{
+"repo": "Venokos/ComfyUI-segment-anything-2",
+"url": "https://github.com/Venokos/ComfyUI-segment-anything-2",
+"branch": "main",
+"ahead": 1,
+"behind": 0,
+"last_commit": "2026-08-27T15:27:09Z",
+"stars": 0,
+"score": 5.8,
+"last_title": "correct downloade to downloaded"
 }
 ]
 },
 "kijai/ComfyUI-MelBandRoFormer": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
+"scanned": "2026-12-17T13:12:52.446692+00:00",
 "forks_listed": 28,
 "candidates": 7,
 "active": [
@@ -889,13 +889,13 @@
 "behind": 0,
 "last_commit": "2026-09-16T17:07:09Z",
 "stars": 1,
-"score": 72.3,
+"score": 71.9,
 "last_title": "Add Demucs htdemucs_ft drum and four-stem separation"
 }
 ]
 },
 "lldacing/ComfyUI_PuLID_Flux_ll": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
+"scanned": "2026-12-17T13:12:52.446692+00:00",
 "forks_listed": 53,
 "candidates": 16,
 "active": [
@@ -918,7 +918,7 @@
 "behind": 0,
 "last_commit": "2026-08-25T03:26:40Z",
 "stars": 0,
-"score": 6.1,
+"score": 5.7,
 "last_title": "Fix TypeError: pulid_forward_orig() unexpected keyword 'timestep_zero_index'"
 },
 {
@@ -929,7 +929,7 @@
 "behind": 0,
 "last_commit": "2026-06-23T00:04:58Z",
 "stars": 1,
-"score": 5.6,
+"score": 5.2,
 "last_title": "fix: ComfyUI 0.23.0 compatibility \u2014 updated `pulid_forward_orig` in `PulidFluxHook.py` to accept `timestep_zero_index` a"
 },
 {
@@ -951,13 +951,13 @@
 "behind": 0,
 "last_commit": "2026-08-02T17:55:49Z",
 "stars": 0,
-"score": 4.8,
+"score": 4.4,
 "last_title": "Fix Flux timestep_zero_index compatibility"
 }
 ]
 },
 "orssorbit/ComfyUI-wanBlockswap": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
+"scanned": "2026-12-17T13:12:52.446692+00:00",
 "forks_listed": 17,
 "candidates": 8,
 "active": [
@@ -986,7 +986,7 @@
 ]
 },
 "cubiq/ComfyUI_InstantID": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
+"scanned": "2026-12-17T13:12:52.446692+00:00",
 "forks_listed": 135,
 "candidates": 9,
 "active": [
@@ -1037,13 +1037,13 @@
 ]
 },
 "christian-byrne/audio-separation-nodes-comfyui": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
+"scanned": "2026-12-17T13:12:52.446692+00:00",
 "forks_listed": 66,
 "candidates": 15,
 "active": []
 },
 "lrzjason/Comfyui-QwenEditUtils": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
+"scanned": "2026-12-17T13:12:52.446692+00:00",
 "forks_listed": 36,
 "candidates": 5,
 "active": [
@@ -1072,10 +1072,21 @@
 ]
 },
 "bash-j/mikey_nodes": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
+"scanned": "2026-12-17T13:12:52.446692+00:00",
 "forks_listed": 29,
 "candidates": 7,
 "active": [
+{
+"repo": "FloyoAI/mikey_nodes",
+"url": "https://github.com/FloyoAI/mikey_nodes",
+"branch": "main",
+"ahead": 5,
+"behind": 0,
+"last_commit": "2026-12-10T17:22:22Z",
+"stars": 0,
+"score": 19.7,
+"last_title": "Merge pull request #1 from ritik-devsecops/floyo/disable-blocked-nodes"
+},
 {
 "repo": "hpbeinert/mikey_nodes",
 "url": "https://github.com/hpbeinert/mikey_nodes",
@@ -1086,17 +1097,6 @@
 "stars": 0,
 "score": 14.0,
 "last_title": "Update .DS_Store"
-},
-{
-"repo": "FloyoAI/mikey_nodes",
-"url": "https://github.com/FloyoAI/mikey_nodes",
-"branch": "main",
-"ahead": 3,
-"behind": 0,
-"last_commit": "2026-02-11T07:30:28Z",
-"stars": 0,
-"score": 6.0,
-"last_title": "Removed Subdirs"
 },
 {
 "repo": "gaonprime-labs/nordy-custom-node-mikey_nodes",
@@ -1112,7 +1112,7 @@
 ]
 },
 "kijai/ComfyUI-DepthAnythingV2": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
+"scanned": "2026-12-17T13:12:52.446692+00:00",
 "forks_listed": 51,
 "candidates": 6,
 "active": []
@@ -4319,8 +4319,8 @@
 ]
 },
 "kijai/ComfyUI-Florence2": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
-"forks_listed": 138,
+"scanned": "2026-12-17T13:12:52.446692+00:00",
+"forks_listed": 139,
 "candidates": 7,
 "active": [
 {
@@ -4417,7 +4417,7 @@
 ]
 },
 "kijai/ComfyUI-WanAnimatePreprocess": {
-"scanned": "2026-12-09T21:05:50.490932+00:00",
+"scanned": "2026-12-17T13:12:52.446692+00:00",
 "forks_listed": 69,
 "candidates": 10,
 "active": [
@@ -4429,7 +4429,7 @@
 "behind": 0,
 "last_commit": "2026-09-21T04:09:45Z",
 "stars": 1,
-"score": 16.6,
+"score": 16.2,
 "last_title": "Update model links: yolov10x from onnx-community, ViTPose from Kijai/vitpose_comfy"
 },
 {
@@ -4440,7 +4440,7 @@
 "behind": 0,
 "last_commit": "2026-06-28T09:14:36Z",
 "stars": 1,
-"score": 5.9,
+"score": 5.4,
 "last_title": "Add directional face bbox padding"
 },
 {
@@ -4451,7 +4451,7 @@
 "behind": 0,
 "last_commit": "2026-07-25T12:34:33Z",
 "stars": 0,
-"score": 4.4,
+"score": 3.9,
 "last_title": "Add install.py to pick onnxruntime-gpu for CUDA major"
 },
 {
@@ -4462,7 +4462,7 @@
 "behind": 0,
 "last_commit": "2026-07-05T13:18:37Z",
 "stars": 0,
-"score": 3.3,
+"score": 2.9,
 "last_title": "Use CPU onnxruntime instead of onnxruntime-gpu"
 }
 ]
