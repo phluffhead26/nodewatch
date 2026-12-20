@@ -2052,7 +2052,7 @@
 "active": []
 },
 "mcmonkeyprojects/sd-dynamic-thresholding": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 111,
 "candidates": 5,
 "active": [
@@ -2070,7 +2070,7 @@
 ]
 },
 "alt-key-project/comfyui-dream-video-batches": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 18,
 "candidates": 2,
 "active": [
@@ -2082,13 +2082,13 @@
 "behind": 0,
 "last_commit": "2026-10-28T14:10:36Z",
 "stars": 0,
-"score": 15.5,
+"score": 15.1,
 "last_title": "for\u7ed3\u675f\u65b0\u589etxt\u529f\u80fd"
 }
 ]
 },
 "LAOGOU-666/Comfyui_LG_Tools": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 10,
 "candidates": 1,
 "active": [
@@ -2106,7 +2106,7 @@
 ]
 },
 "kijai/ComfyUI-CogVideoXWrapper": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 105,
 "candidates": 4,
 "active": [
@@ -2124,7 +2124,7 @@
 ]
 },
 "audioscavenger/save-image-extended-comfyui": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 25,
 "candidates": 6,
 "active": [
@@ -2147,7 +2147,7 @@
 "behind": 0,
 "last_commit": "2026-10-27T18:12:56Z",
 "stars": 0,
-"score": 9.4,
+"score": 9.1,
 "last_title": "Restore shared folder counters for existing workflows"
 },
 {
@@ -2158,7 +2158,7 @@
 "behind": 0,
 "last_commit": "2026-07-31T19:32:26Z",
 "stars": 0,
-"score": 8.6,
+"score": 8.2,
 "last_title": ":memo: Add example screeenshot"
 },
 {
@@ -2169,7 +2169,7 @@
 "behind": 0,
 "last_commit": "2026-06-17T23:36:58Z",
 "stars": 0,
-"score": 4.2,
+"score": 4.0,
 "last_title": "Updated name, version, and other metadata"
 },
 {
@@ -2180,14 +2180,14 @@
 "behind": 0,
 "last_commit": "2026-07-11T21:19:53Z",
 "stars": 0,
-"score": 3.4,
+"score": 3.1,
 "last_title": "feat: write positive/negative_text_opt into image metadata (fixes #45)"
 }
 ]
 },
 "huanngzh/ComfyUI-MVAdapter": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
-"forks_listed": 49,
+"scanned": "2026-12-20T12:23:23.442988+00:00",
+"forks_listed": 50,
 "candidates": 7,
 "active": [
 {
@@ -2226,31 +2226,31 @@
 ]
 },
 "Miosp/ComfyUI-FBCNN": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 7,
 "candidates": 1,
 "active": []
 },
 "fearnworks/ComfyUI_FearnworksNodes": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 8,
 "candidates": 2,
 "active": []
 },
 "xhiroga/ComfyUI-FramePackWrapper_PlusOne": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 5,
 "candidates": 1,
 "active": []
 },
 "traugdor/ComfyUI-UltimateSDUpscale-GGUF": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 5,
 "candidates": 0,
 "active": []
 },
 "1038lab/ComfyUI-JoyCaption": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 41,
 "candidates": 16,
 "active": [
@@ -2262,7 +2262,7 @@
 "behind": 0,
 "last_commit": "2026-11-27T10:54:26Z",
 "stars": 0,
-"score": 15.2,
+"score": 14.7,
 "last_title": "Fix GGUF cache ownership and fail on captioning errors"
 },
 {
@@ -2273,7 +2273,7 @@
 "behind": 0,
 "last_commit": "2026-10-23T12:33:45Z",
 "stars": 0,
-"score": 13.2,
+"score": 12.8,
 "last_title": "Update JC.py"
 },
 {
@@ -2284,13 +2284,13 @@
 "behind": 0,
 "last_commit": "2026-10-30T13:27:41Z",
 "stars": 0,
-"score": 11.6,
+"score": 11.2,
 "last_title": "Merge pull request #1 from Ronnasayd/fix/issue-61-sizedict"
 }
 ]
 },
 "vuongminh1907/ComfyUI_ZenID": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 24,
 "candidates": 9,
 "active": [
@@ -2308,13 +2308,13 @@
 ]
 },
 "MinorBoy/ComfyUI_essentials_mb": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 4,
 "candidates": 0,
 "active": []
 },
 "CY-CHENYUE/ComfyUI-Janus-Pro": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 79,
 "candidates": 14,
 "active": [
@@ -2376,7 +2376,7 @@
 ]
 },
 "pamparamm/sd-perturbed-attention": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 27,
 "candidates": 3,
 "active": [
@@ -2388,19 +2388,19 @@
 "behind": 0,
 "last_commit": "2026-12-06T00:55:47Z",
 "stars": 0,
-"score": 39.7,
+"score": 39.2,
 "last_title": "Add Anima NAG support for Forge Neo"
 }
 ]
 },
 "siliconflow/BizyAir": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 56,
 "candidates": 11,
 "active": []
 },
 "AIrjen/OneButtonPrompt": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 106,
 "candidates": 7,
 "active": [
@@ -2412,7 +2412,7 @@
 "behind": 68,
 "last_commit": "2026-09-02T17:13:23Z",
 "stars": 1,
-"score": 31.4,
+"score": 31.0,
 "last_title": "Add files via upload"
 },
 {
@@ -2440,13 +2440,13 @@
 ]
 },
 "LevelPixel/ComfyUI-LevelPixel": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 4,
 "candidates": 2,
 "active": []
 },
 "receyuki/comfyui-prompt-reader-node": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 43,
 "candidates": 8,
 "active": [
@@ -2469,7 +2469,7 @@
 "behind": 0,
 "last_commit": "2026-08-17T06:36:07Z",
 "stars": 0,
-"score": 5.5,
+"score": 5.1,
 "last_title": "Fix SDPromptReader image path resolution for output folder"
 },
 {
@@ -2497,7 +2497,7 @@
 ]
 },
 "traugdor/ComfyUI-quadMoons-nodes": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 6,
 "candidates": 1,
 "active": [
@@ -2515,13 +2515,13 @@
 ]
 },
 "r-vage/ComfyUI-RvTools_v2": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 6,
 "candidates": 0,
 "active": []
 },
 "Flow-two/ComfyUI-WanStartEndFramesNative": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 7,
 "candidates": 3,
 "active": [
@@ -2533,15 +2533,15 @@
 "behind": 0,
 "last_commit": "2026-07-02T17:21:18Z",
 "stars": 0,
-"score": 6.9,
+"score": 6.6,
 "last_title": "Update nodes.py"
 }
 ]
 },
 "Enemyx-net/VibeVoice-ComfyUI": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 129,
-"candidates": 14,
+"candidates": 15,
 "active": [
 {
 "repo": "nikhilprasanth/VibeVoice-ComfyUI",
@@ -2551,7 +2551,7 @@
 "behind": 0,
 "last_commit": "2026-08-29T12:45:45Z",
 "stars": 5,
-"score": 27.9,
+"score": 27.5,
 "last_title": "Merge pull request #3 from nikhilprasanth/claude/vibevoice-speech-mask-alignment-9tri2p"
 },
 {
@@ -2562,7 +2562,7 @@
 "behind": 1,
 "last_commit": "2026-12-10T12:44:08Z",
 "stars": 0,
-"score": 27.9,
+"score": 27.5,
 "last_title": "Merge pull request #2 from FloyoAI/block-prod-restricted-nodes"
 },
 {
@@ -2577,20 +2577,20 @@
 "last_title": "add rescale to the nodes"
 },
 {
-"repo": "needaccforwhonix/VibeVoice-ComfyUI",
-"url": "https://github.com/needaccforwhonix/VibeVoice-ComfyUI",
+"repo": "IronLea/VibeVoice-ComfyUI",
+"url": "https://github.com/IronLea/VibeVoice-ComfyUI",
 "branch": "main",
-"ahead": 3,
+"ahead": 1,
 "behind": 0,
-"last_commit": "2026-11-07T02:17:40Z",
+"last_commit": "2026-12-17T14:19:50Z",
 "stars": 0,
-"score": 14.1,
-"last_title": "chore(sync): lossless upstream merge from Enemyx-net/VibeVoice-ComfyUI:main"
+"score": 11.9,
+"last_title": "Sync fork with upstream main"
 }
 ]
 },
 "Layer-norm/comfyui-lama-remover": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 24,
 "candidates": 4,
 "active": [
@@ -2619,7 +2619,7 @@
 ]
 },
 "erosDiffusion/ComfyUI-EulerDiscreteScheduler": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 34,
 "candidates": 4,
 "active": [
@@ -2642,13 +2642,13 @@
 "behind": 0,
 "last_commit": "2026-07-08T20:19:19Z",
 "stars": 0,
-"score": 5.3,
+"score": 4.9,
 "last_title": "Fix tooltip for sigma schedule ending step in FlowMatchEulerSchedulerNode"
 }
 ]
 },
 "theUpsider/ComfyUI-Styles_CSV_Loader": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 14,
 "candidates": 3,
 "active": [
@@ -2666,7 +2666,7 @@
 ]
 },
 "madtunebk/ComfyUI-ControlnetAux": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 8,
 "candidates": 2,
 "active": [
@@ -2684,7 +2684,7 @@
 ]
 },
 "11cafe/comfyui-workspace-manager": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 83,
 "candidates": 7,
 "active": [
@@ -2692,23 +2692,23 @@
 "repo": "breiti35/comfyui-workspace-manager",
 "url": "https://github.com/breiti35/comfyui-workspace-manager",
 "branch": "main",
-"ahead": 161,
+"ahead": 166,
 "behind": 0,
-"last_commit": "2026-10-24T18:17:15Z",
+"last_commit": "2026-12-18T20:54:19Z",
 "stars": 0,
-"score": 107.3,
-"last_title": "docs: Fahrplan 4/6/7 erledigt, Uebergabe v2.2.0"
+"score": 109.9,
+"last_title": "docs: Uebergabe nach Release v2.2.1"
 },
 {
 "repo": "wkdtjs/comfyui-workspace-manager",
 "url": "https://github.com/wkdtjs/comfyui-workspace-manager",
 "branch": "main",
-"ahead": 1,
+"ahead": 2,
 "behind": 0,
-"last_commit": "2026-12-06T06:18:30Z",
+"last_commit": "2026-12-12T23:01:38Z",
 "stars": 0,
-"score": 11.7,
-"last_title": "Node 2.0 and Optimizing"
+"score": 13.6,
+"last_title": "Fixed an error where Failed to save workflow draft logs were repeatedly generated."
 },
 {
 "repo": "clsard/comfyui-workspace-manager-myfork",
@@ -2735,7 +2735,7 @@
 ]
 },
 "nkchocoai/ComfyUI-SaveImageWithMetaData": {
-"scanned": "2026-12-12T22:16:57.121881+00:00",
+"scanned": "2026-12-20T12:23:23.442988+00:00",
 "forks_listed": 33,
 "candidates": 12,
 "active": [
@@ -2747,19 +2747,19 @@
 "behind": 0,
 "last_commit": "2026-10-20T01:21:33Z",
 "stars": 29,
-"score": 121.8,
+"score": 121.3,
 "last_title": "Merge pull request #156 from xxmjskxx/test/multichunk-safetensors-hashing"
 },
 {
 "repo": "comfy-nodes/ComfyUI-SaveImageWithMetaData",
 "url": "https://github.com/comfy-nodes/ComfyUI-SaveImageWithMetaData",
 "branch": "master",
-"ahead": 41,
+"ahead": 42,
 "behind": 0,
-"last_commit": "2026-06-10T14:07:42Z",
+"last_commit": "2026-12-19T02:12:09Z",
 "stars": 4,
-"score": 89.0,
-"last_title": "refactor(cache): update output cache retrieval to use get_local"
+"score": 100.9,
+"last_title": "fix(execution): add support for async execution and coroutine hooks"
 },
 {
 "repo": "MortalSage/ComfyUI-SaveImageWithMetaData-OptionalEmbedWorkflow",
@@ -4558,6 +4558,68 @@
 "stars": 0,
 "score": 24.4,
 "last_title": "Merge pull request #14 from xmarre/codex/apply-patch-for-hdr-tracing-enhancements"
+}
+]
+},
+"ssitu/ComfyUI_UltimateSDUpscale": {
+"scanned": "2026-12-20T12:23:23.442988+00:00",
+"forks_listed": 117,
+"candidates": 9,
+"active": [
+{
+"repo": "Blakeem/ComfyUI_UltimateSDUpscaleGuider",
+"url": "https://github.com/Blakeem/ComfyUI_UltimateSDUpscaleGuider",
+"branch": "main",
+"ahead": 22,
+"behind": 0,
+"last_commit": "2026-07-24T02:01:55Z",
+"stars": 5,
+"score": 53.5,
+"last_title": "Update README.md"
+},
+{
+"repo": "Randy420Marsh/ComfyUI_UltimateSDUpscale",
+"url": "https://github.com/Randy420Marsh/ComfyUI_UltimateSDUpscale",
+"branch": "main",
+"ahead": 23,
+"behind": 0,
+"last_commit": "2026-06-28T05:21:09Z",
+"stars": 1,
+"score": 49.3,
+"last_title": "Merge branch 'ssitu:main' into main"
+},
+{
+"repo": "speedyrulz/ComfyUI_UltimateSDUpscale",
+"url": "https://github.com/speedyrulz/ComfyUI_UltimateSDUpscale",
+"branch": "main",
+"ahead": 7,
+"behind": 0,
+"last_commit": "2026-11-16T20:21:53Z",
+"stars": 0,
+"score": 22.2,
+"last_title": "Merge pull request #4 from speedyrulz/fix/h3-worker-warmup-timeout"
+},
+{
+"repo": "lpnmqrpbmjx1064/comfyui-ultimatesdupscale-fork",
+"url": "https://github.com/lpnmqrpbmjx1064/comfyui-ultimatesdupscale-fork",
+"branch": "main",
+"ahead": 4,
+"behind": 0,
+"last_commit": "2026-11-07T19:08:10Z",
+"stars": 0,
+"score": 15.7,
+"last_title": "README: do not claim a CI pipeline that is not in the repo"
+},
+{
+"repo": "landian01/ComfyUI_UltimateSDUpscale_GPU",
+"url": "https://github.com/landian01/ComfyUI_UltimateSDUpscale_GPU",
+"branch": "main",
+"ahead": 1,
+"behind": 0,
+"last_commit": "2026-10-16T18:35:06Z",
+"stars": 0,
+"score": 8.4,
+"last_title": "Add GPU tensor tiled upscale node"
 }
 ]
 }
