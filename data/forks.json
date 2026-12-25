@@ -4445,7 +4445,7 @@
 ]
 },
 "phazei/ComfyUI-HunyuanVideo-Foley": {
-"scanned": "2026-12-18T12:51:18.603122+00:00",
+"scanned": "2026-12-25T13:54:20.235651+00:00",
 "forks_listed": 6,
 "candidates": 0,
 "active": []
@@ -4463,7 +4463,7 @@
 "active": []
 },
 "ltdrdata/was-node-suite-comfyui": {
-"scanned": "2026-12-18T12:51:18.603122+00:00",
+"scanned": "2026-12-25T13:54:20.235651+00:00",
 "forks_listed": 43,
 "candidates": 10,
 "active": [
@@ -4475,7 +4475,7 @@
 "behind": 6,
 "last_commit": "2026-11-11T07:45:44Z",
 "stars": 1,
-"score": 110.9,
+"score": 110.6,
 "last_title": "fix: address PR review feedback for JPEG workflow support"
 },
 {
@@ -4486,7 +4486,7 @@
 "behind": 0,
 "last_commit": "2026-12-03T20:03:15Z",
 "stars": 0,
-"score": 13.2,
+"score": 12.8,
 "last_title": "Replace the dead hits.seeyoufarm.com counter with a working hits.sh counter"
 }
 ]
@@ -4597,6 +4597,64 @@
 "stars": 0,
 "score": 8.4,
 "last_title": "Add GPU tensor tiled upscale node"
+}
+]
+},
+"huwhitememes/comfyui-krea2-conditioning": {
+"scanned": "2026-12-25T13:54:20.235651+00:00",
+"forks_listed": 15,
+"candidates": 2,
+"active": [
+{
+"repo": "aoleg/neo-krea2-conditioning",
+"url": "https://github.com/aoleg/neo-krea2-conditioning",
+"branch": "main",
+"ahead": 2,
+"behind": 0,
+"last_commit": "2026-08-16T22:57:27Z",
+"stars": 0,
+"score": 6.8,
+"last_title": "readme"
+},
+{
+"repo": "jalberty2018/comfyui-krea2-conditioning",
+"url": "https://github.com/jalberty2018/comfyui-krea2-conditioning",
+"branch": "main",
+"ahead": 1,
+"behind": 0,
+"last_commit": "2026-06-28T09:57:41Z",
+"stars": 0,
+"score": 2.0,
+"last_title": "Solver confict with ComfyUI-ConditioningKrea2Rebalance"
+}
+]
+},
+"ethanfel/ComfyUI-Krea2TextEncoder": {
+"scanned": "2026-12-25T13:54:20.235651+00:00",
+"forks_listed": 13,
+"candidates": 3,
+"active": [
+{
+"repo": "MohammadAboulEla/ComfyUI-Krea2TextEncoder",
+"url": "https://github.com/MohammadAboulEla/ComfyUI-Krea2TextEncoder",
+"branch": "main",
+"ahead": 2,
+"behind": 0,
+"last_commit": "2026-07-30T02:49:52Z",
+"stars": 1,
+"score": 8.8,
+"last_title": "add image_end_percent"
+},
+{
+"repo": "LiamVisionary/ComfyUI-Krea2TextEncoder",
+"url": "https://github.com/LiamVisionary/ComfyUI-Krea2TextEncoder",
+"branch": "main",
+"ahead": 4,
+"behind": 0,
+"last_commit": "2026-07-06T06:13:45Z",
+"stars": 0,
+"score": 8.4,
+"last_title": "Save current Comfy worktree"
 }
 ]
 }
