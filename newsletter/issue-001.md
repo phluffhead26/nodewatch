@@ -1,33 +1,33 @@
-# NodeWatch Weekly — Issue #1 (2026-12-28)
+# NodeWatch Weekly — Issue #1 (2026-12-29)
 
-*The health report for ComfyUI custom nodes. We track the top 300 node packs (by Comfy Registry downloads) out of 7,134 registered.*
+*The health report for ComfyUI custom nodes. We track the top 300 node packs (by Comfy Registry downloads) out of 7,148 registered.*
 
 ## The big picture
 - **182** of 300 popular packs are **Active** (commit within the last year); **117** look **stale**, and **113** haven't had a commit in over a year (stale), and **53** active packs are *Quiet* (6–12 months without a commit).
 - In the **top 50**, 10 are stale (no commit in 12+ months), including household names:
-  - **ComfyUI_essentials** (#7, 3,249,436 downloads, 1229 ★) — last commit 2025-04-14
-  - **ComfyUI-Crystools** (#11, 2,627,555 downloads, 2052 ★) — last commit 2025-10-26
-  - **ComfyUI_IPAdapter_plus** (#20, 1,693,838 downloads, 6222 ★) — last commit 2025-04-14
-  - **ComfyUI-mxToolkit** (#21, 1,291,503 downloads, 320 ★) — last commit 2025-05-07
-  - **Derfuu_ComfyUI_ModdedNodes** (#36, 813,668 downloads, 456 ★) — last commit 2024-06-22
-  - **ControlAltAI_Nodes** (#39, 732,810 downloads, 210 ★) — last commit 2025-06-05
-  - **ComfyUI-WD14-Tagger** (#42, 644,759 downloads, 1297 ★) — last commit 2025-07-11
-  - **ComfyUI-TeaCache** (#43, 627,615 downloads, 1097 ★) — last commit 2025-07-12
+  - **ComfyUI_essentials** (#7, 3,251,307 downloads, 1234 ★) — last commit 2025-04-14
+  - **ComfyUI-Crystools** (#11, 2,629,957 downloads, 2052 ★) — last commit 2025-10-26
+  - **ComfyUI_IPAdapter_plus** (#20, 1,695,183 downloads, 6223 ★) — last commit 2025-04-14
+  - **ComfyUI-mxToolkit** (#21, 1,292,229 downloads, 320 ★) — last commit 2025-05-07
+  - **Derfuu_ComfyUI_ModdedNodes** (#36, 814,053 downloads, 457 ★) — last commit 2024-06-22
+  - **ControlAltAI_Nodes** (#38, 733,229 downloads, 210 ★) — last commit 2025-06-05
+  - **ComfyUI-WD14-Tagger** (#42, 645,138 downloads, 1297 ★) — last commit 2025-07-11
+  - **ComfyUI-TeaCache** (#43, 627,693 downloads, 1097 ★) — last commit 2025-07-12
 - Only **13** of 300 declare a `requires-comfyui` range in pyproject.toml — so version compatibility is mostly guesswork for users.
-- **25** packs shipped commits this week; **20** published a new registry release.
+- **20** packs shipped commits this week; **24** published a new registry release.
 
 ## 📈 Error spikes (worth checking recent issues)
-- **AusBoss** — 7 error-titled issues in last 30 days vs 1.33/month baseline; 10.06 per 100K downloads — worth checking recent issues. Recent reports: [ComfyUI release: the pack's nightly check fails](https://github.com/ausboss/ComfyUI-AusBoss/issues/475); [ComfyUI master: the pack's nightly check fails](https://github.com/ausboss/ComfyUI-AusBoss/issues/474); [ComfyUI master: the pack's nightly check fails](https://github.com/ausboss/ComfyUI-AusBoss/issues/472)
+- **AusBoss** — 7 error-titled issues in last 30 days vs 1.33/month baseline; 9.96 per 100K downloads — worth checking recent issues. Recent reports: [ComfyUI release: the pack's nightly check fails](https://github.com/ausboss/ComfyUI-AusBoss/issues/475); [ComfyUI master: the pack's nightly check fails](https://github.com/ausboss/ComfyUI-AusBoss/issues/474); [ComfyUI master: the pack's nightly check fails](https://github.com/ausboss/ComfyUI-AusBoss/issues/472)
 
 ## 🔥 Rising this week
-- **VRGameDevGirl Custom Nodes** — +86 stars in 30 days
+- **VRGameDevGirl Custom Nodes** — +89 stars in 30 days
 - **ComfyUI-GGUF** — +84 stars in 30 days
-- **Prompt Assistant** — +80 stars in 30 days
-- **rgthree-comfy** — +78 stars in 30 days
 - **ComfyUI-Lora-Manager** — +78 stars in 30 days
-- **ComfyUI-KJNodes** — +64 stars in 30 days
+- **Prompt Assistant** — +77 stars in 30 days
+- **rgthree-comfy** — +73 stars in 30 days
 - **FastVideo** — +64 stars in 30 days
-- **ComfyUI-RMBG** — +60 stars in 30 days
+- **ComfyUI-KJNodes** — +62 stars in 30 days
+- **ComfyUI-RMBG** — +62 stars in 30 days
 
 ## 🍴 Active forks of stale packs (suggestions, not endorsements)
 - **ComfyUI-GGUF** → [molbal/ComfyUI-GGUF](https://github.com/molbal/ComfyUI-GGUF): 146 commits ahead, last commit 2026-12-21
@@ -38,16 +38,16 @@
 - **WAS Node Suite (Revised)** → [TZFC/was-node-suite-comfyui](https://github.com/TZFC/was-node-suite-comfyui): 78 commits ahead, last commit 2026-11-11
 
 ## 🚀 Fresh releases this week
+- **ComfyUI Impact Pack** v9.7.3 (2026-12-29)
+- **ComfyUI-Nunchaku QwenImage&Z-Image Turbo LoraStack** v3.0.1 (2026-12-29)
+- **comfyui-tooling-nodes** v3.5.0 (2026-12-28)
+- **comfyui-inpaint-nodes** v1.6.0 (2026-12-28)
 - **ComfyUI Inspire Pack** v1.29.0 (2026-12-28)
-- **ComfyUI-Nunchaku QwenImage&Z-Image Turbo LoraStack** v3.0.0 (2026-12-28)
 - **ComfyUI LC123 Nodes** v1.58.29 (2026-12-28)
 - **AusBoss** v2.37.2 (2026-12-28)
 - **DemonAlone-nodes-ComfyUI** v6.6.2 (2026-12-27)
 - **ComfyUI-BFSNodes** v1.126.0 (2026-12-27)
 - **ComfyUI-DaSiWa-Nodes** v0.5.95 (2026-12-27)
-- **ComfyUI MCP | Agent Panel** v1.3.1 (2026-12-27)
-- **ComfyUI_LayerStyle** v2.0.47 (2026-12-27)
-- **ComfyUI Impact Pack** v9.7.2 (2026-12-27)
 
 ## 🪦 Gone missing
 - **comfyui-reactor-node** — `Gourieff/comfyui-reactor-node` no longer resolves on GitHub (still listed in the registry)
