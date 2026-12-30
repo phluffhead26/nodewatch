@@ -3902,7 +3902,7 @@
 "active": []
 },
 "Extraltodeus/sigmas_tools_and_the_golden_scheduler": {
-"scanned": "2026-12-22T14:11:17.016293+00:00",
+"scanned": "2026-12-30T14:26:28.562297+00:00",
 "forks_listed": 14,
 "candidates": 1,
 "active": []
@@ -3926,7 +3926,7 @@
 ]
 },
 "Mattabyte/ComfyUI-LTXVideo-Registry_Mattabyte": {
-"scanned": "2026-12-23T13:54:50.926459+00:00",
+"scanned": "2026-12-30T14:26:28.562297+00:00",
 "forks_listed": 2,
 "candidates": 1,
 "active": []
@@ -3944,7 +3944,7 @@
 "active": []
 },
 "billwuhao/ComfyUI_ACE-Step": {
-"scanned": "2026-12-23T13:54:50.926459+00:00",
+"scanned": "2026-12-30T14:26:28.562297+00:00",
 "forks_listed": 23,
 "candidates": 4,
 "active": [
@@ -3962,13 +3962,13 @@
 ]
 },
 "akatz-ai/ComfyUI-Basic-Math": {
-"scanned": "2026-12-23T13:54:50.926459+00:00",
+"scanned": "2026-12-30T14:26:28.562297+00:00",
 "forks_listed": 4,
 "candidates": 2,
 "active": []
 },
 "Visionatrix/ComfyUI-Gemini": {
-"scanned": "2026-12-23T13:54:50.926459+00:00",
+"scanned": "2026-12-30T14:26:28.562297+00:00",
 "forks_listed": 10,
 "candidates": 7,
 "active": [
@@ -3980,7 +3980,7 @@
 "behind": 0,
 "last_commit": "2026-08-23T01:03:21Z",
 "stars": 0,
-"score": 19.2,
+"score": 18.8,
 "last_title": "Update README to enforce .bat file for API key usage"
 },
 {
@@ -3991,31 +3991,31 @@
 "behind": 0,
 "last_commit": "2026-11-03T11:50:04Z",
 "stars": 0,
-"score": 17.2,
+"score": 16.8,
 "last_title": "[pre-commit.ci] auto fixes from pre-commit.com hooks"
 }
 ]
 },
 "MushroomFleet/DJZ-Nodes": {
-"scanned": "2026-12-23T13:54:50.926459+00:00",
+"scanned": "2026-12-30T14:26:28.562297+00:00",
 "forks_listed": 16,
 "candidates": 2,
 "active": []
 },
 "ycyy/ComfyUI-YCYY-LoraInfo": {
-"scanned": "2026-12-23T13:54:50.926459+00:00",
+"scanned": "2026-12-30T14:26:28.562297+00:00",
 "forks_listed": 3,
 "candidates": 0,
 "active": []
 },
 "glibsonoran/Plush-for-ComfyUI": {
-"scanned": "2026-12-23T13:54:50.926459+00:00",
+"scanned": "2026-12-30T14:26:28.562297+00:00",
 "forks_listed": 17,
 "candidates": 0,
 "active": []
 },
 "alexcong/ComfyUI_QwenVL": {
-"scanned": "2026-12-23T13:54:50.926459+00:00",
+"scanned": "2026-12-30T14:26:28.562297+00:00",
 "forks_listed": 24,
 "candidates": 2,
 "active": [
@@ -4033,7 +4033,7 @@
 ]
 },
 "marhensa/sdxl-recommended-res-calc": {
-"scanned": "2026-12-23T13:54:50.926459+00:00",
+"scanned": "2026-12-30T14:26:28.562297+00:00",
 "forks_listed": 6,
 "candidates": 1,
 "active": []
@@ -4092,7 +4092,7 @@
 ]
 },
 "ShammiG/ComfyUI-Simple_Readable_Metadata-SG": {
-"scanned": "2026-12-23T13:54:50.926459+00:00",
+"scanned": "2026-12-30T14:26:28.562297+00:00",
 "forks_listed": 6,
 "candidates": 1,
 "active": [
@@ -4104,13 +4104,13 @@
 "behind": 0,
 "last_commit": "2026-09-16T02:14:11Z",
 "stars": 0,
-"score": 6.6,
+"score": 6.2,
 "last_title": "Extend WebUI extraction patterns"
 }
 ]
 },
 "comfy-deploy/comfyui-llm-toolkit": {
-"scanned": "2026-12-23T13:54:50.926459+00:00",
+"scanned": "2026-12-30T14:26:28.562297+00:00",
 "forks_listed": 22,
 "candidates": 6,
 "active": [
@@ -4133,7 +4133,7 @@
 "behind": 0,
 "last_commit": "2026-07-26T13:39:24Z",
 "stars": 0,
-"score": 3.7,
+"score": 3.3,
 "last_title": "adding all the things"
 },
 {
@@ -4144,13 +4144,13 @@
 "behind": 0,
 "last_commit": "2026-07-06T15:45:53Z",
 "stars": 0,
-"score": 2.6,
+"score": 2.2,
 "last_title": "Fix/openrouter support (#1)"
 }
 ]
 },
 "pamparamm/ComfyUI_IPAdapter_plus": {
-"scanned": "2026-12-23T13:54:50.926459+00:00",
+"scanned": "2026-12-30T14:26:28.562297+00:00",
 "forks_listed": 2,
 "candidates": 0,
 "active": []
@@ -4185,7 +4185,7 @@
 ]
 },
 "Munkyfoot/ComfyUI-TextOverlay": {
-"scanned": "2026-12-23T13:54:50.926459+00:00",
+"scanned": "2026-12-30T14:26:28.562297+00:00",
 "forks_listed": 15,
 "candidates": 1,
 "active": [
@@ -4343,7 +4343,7 @@
 ]
 },
 "PozzettiAndrea/ComfyUI-SAM3": {
-"scanned": "2026-12-23T13:54:50.926459+00:00",
+"scanned": "2026-12-30T14:26:28.562297+00:00",
 "forks_listed": 79,
 "candidates": 13,
 "active": [
@@ -4355,7 +4355,7 @@
 "behind": 0,
 "last_commit": "2026-09-06T22:25:36Z",
 "stars": 0,
-"score": 50.1,
+"score": 49.7,
 "last_title": "Update README.md"
 },
 {
@@ -4366,7 +4366,7 @@
 "behind": 160,
 "last_commit": "2026-08-02T14:42:49Z",
 "stars": 3,
-"score": 26.1,
+"score": 25.7,
 "last_title": "Update repository URL in pyproject.toml"
 },
 {
@@ -4377,7 +4377,7 @@
 "behind": 0,
 "last_commit": "2026-11-18T00:36:51Z",
 "stars": 0,
-"score": 20.1,
+"score": 19.7,
 "last_title": "made it possible to feed in Magic Wand Mask block size via a wire"
 },
 {
@@ -4388,7 +4388,7 @@
 "behind": 0,
 "last_commit": "2026-09-03T09:05:29Z",
 "stars": 0,
-"score": 17.8,
+"score": 17.4,
 "last_title": "fix VRAM"
 }
 ]
@@ -4492,7 +4492,7 @@
 ]
 },
 "mattjohnpowell/comfyui-lmstudio-image-to-text-node": {
-"scanned": "2026-12-23T13:54:50.926459+00:00",
+"scanned": "2026-12-30T14:26:28.562297+00:00",
 "forks_listed": 16,
 "candidates": 3,
 "active": [
@@ -4504,7 +4504,7 @@
 "behind": 0,
 "last_commit": "2026-08-14T00:27:08Z",
 "stars": 0,
-"score": 10.7,
+"score": 10.3,
 "last_title": "Merge pull request #2 from robsturgill/feat/multi-image-batch-support"
 },
 {
@@ -4515,7 +4515,7 @@
 "behind": 0,
 "last_commit": "2026-08-31T23:18:25Z",
 "stars": 0,
-"score": 5.7,
+"score": 5.3,
 "last_title": "Supports the input of multiple images"
 }
 ]
