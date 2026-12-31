@@ -29,25 +29,25 @@
 ]
 },
 "pythongosssss/ComfyUI-Custom-Scripts": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
-"forks_listed": 152,
-"candidates": 26,
+"scanned": "2026-12-31T14:38:24.836155+00:00",
+"forks_listed": 153,
+"candidates": 29,
 "active": [
 {
-"repo": "Endericedragon/ComfyUI-Custom-Scripts",
-"url": "https://github.com/Endericedragon/ComfyUI-Custom-Scripts",
+"repo": "FurkanGozukara/ComfyUI-Custom-Scripts",
+"url": "https://github.com/FurkanGozukara/ComfyUI-Custom-Scripts",
 "branch": "main",
-"ahead": 9,
+"ahead": 2,
 "behind": 0,
-"last_commit": "2026-12-20T05:54:59Z",
+"last_commit": "2026-12-26T18:50:49Z",
 "stars": 0,
-"score": 27.8,
-"last_title": "\u89e3\u51b3\u4e86\u81ea\u52a8\u8865\u5168\u7684\u7eb5\u5411\u504f\u79fb\u4e0d\u6b63\u786e\u7684\u95ee\u9898\u3002\u539f\u65b9\u6848\u83b7\u5f97\u7684\u884c\u9ad8\u662f\"normal\"\uff0c\u73b0\u5728\u91c7\u7528\u5b57\u4f53\u5927\u5c0f\u76841.2\u500d\u7c97\u7565\u66ff\u4ee3"
+"score": 13.8,
+"last_title": "Add SECourses notice"
 }
 ]
 },
 "cubiq/ComfyUI_essentials": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
+"scanned": "2026-12-31T14:38:24.836155+00:00",
 "forks_listed": 183,
 "candidates": 29,
 "active": [
@@ -98,9 +98,9 @@
 ]
 },
 "city96/ComfyUI-GGUF": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
-"forks_listed": 172,
-"candidates": 59,
+"scanned": "2026-12-31T14:38:24.836155+00:00",
+"forks_listed": 173,
+"candidates": 57,
 "active": [
 {
 "repo": "molbal/ComfyUI-GGUF",
@@ -109,8 +109,8 @@
 "ahead": 146,
 "behind": 0,
 "last_commit": "2026-12-21T19:59:53Z",
-"stars": 120,
-"score": 130.6,
+"stars": 127,
+"score": 130.5,
 "last_title": "Bump version from 26.12.09 to 26.12.21"
 },
 {
@@ -120,8 +120,8 @@
 "ahead": 167,
 "behind": 0,
 "last_commit": "2026-10-22T19:33:40Z",
-"stars": 39,
-"score": 122.5,
+"stars": 40,
+"score": 122.2,
 "last_title": "2.21.0: port OmniVoice loader and short/long TTS nodes"
 },
 {
@@ -132,7 +132,7 @@
 "behind": 0,
 "last_commit": "2026-08-08T22:29:58Z",
 "stars": 11,
-"score": 105.1,
+"score": 104.8,
 "last_title": "Fix MiniMax H3 GGUF loading"
 },
 {
@@ -142,8 +142,8 @@
 "ahead": 8,
 "behind": 0,
 "last_commit": "2026-11-12T17:05:27Z",
-"stars": 273,
-"score": 48.0,
+"stars": 278,
+"score": 47.7,
 "last_title": "feat: add Qwen3.5 GGUF text encoder support"
 },
 {
@@ -154,15 +154,15 @@
 "behind": 0,
 "last_commit": "2026-10-08T13:58:13Z",
 "stars": 24,
-"score": 47.7,
+"score": 47.3,
 "last_title": "Add ComfyUI 0.39 Linear input_act compatibility"
 }
 ]
 },
 "crystian/ComfyUI-Crystools": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
-"forks_listed": 164,
-"candidates": 40,
+"scanned": "2026-12-31T14:38:24.836155+00:00",
+"forks_listed": 163,
+"candidates": 39,
 "active": [
 {
 "repo": "576576/ComfyUI-UsageMonitor",
@@ -172,7 +172,7 @@
 "behind": 0,
 "last_commit": "2026-08-17T06:50:28Z",
 "stars": 3,
-"score": 78.8,
+"score": 78.4,
 "last_title": "Update actual images"
 },
 {
@@ -183,7 +183,7 @@
 "behind": 0,
 "last_commit": "2026-09-04T17:06:36Z",
 "stars": 2,
-"score": 42.6,
+"score": 42.3,
 "last_title": "1.28.0"
 },
 {
@@ -194,7 +194,7 @@
 "behind": 0,
 "last_commit": "2026-08-22T08:23:50Z",
 "stars": 3,
-"score": 19.1,
+"score": 18.7,
 "last_title": "Fix GPU monitoring recovery and metadata warning"
 },
 {
@@ -302,9 +302,9 @@
 ]
 },
 "cubiq/ComfyUI_IPAdapter_plus": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
-"forks_listed": 184,
-"candidates": 14,
+"scanned": "2026-12-31T14:38:24.836155+00:00",
+"forks_listed": 185,
+"candidates": 16,
 "active": [
 {
 "repo": "pamparamm/ComfyUI_IPAdapter_plus",
@@ -318,15 +318,15 @@
 "last_title": "Use optimized_attention in PerceiverAttention"
 },
 {
-"repo": "themex138/ComfyUI_IPAdapter_plus",
-"url": "https://github.com/themex138/ComfyUI_IPAdapter_plus",
+"repo": "FurkanGozukara/ComfyUI_IPAdapter_plus",
+"url": "https://github.com/FurkanGozukara/ComfyUI_IPAdapter_plus",
 "branch": "main",
-"ahead": 5,
+"ahead": 2,
 "behind": 0,
-"last_commit": "2026-10-27T20:22:19Z",
+"last_commit": "2026-12-26T20:53:44Z",
 "stars": 0,
-"score": 16.8,
-"last_title": "Add median reference embedding combination"
+"score": 13.8,
+"last_title": "Add SECourses notice"
 },
 {
 "repo": "LooKsAsian97/ComfyUI_IPAdapter_plus",
@@ -336,13 +336,13 @@
 "behind": 0,
 "last_commit": "2026-12-18T05:53:06Z",
 "stars": 0,
-"score": 13.7,
+"score": 13.3,
 "last_title": "Created using Colab"
 }
 ]
 },
 "Smirnov75/ComfyUI-mxToolkit": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
+"scanned": "2026-12-31T14:38:24.836155+00:00",
 "forks_listed": 34,
 "candidates": 8,
 "active": [
@@ -365,19 +365,8 @@
 "behind": 0,
 "last_commit": "2026-12-10T22:21:41Z",
 "stars": 0,
-"score": 13.3,
+"score": 12.9,
 "last_title": "bug fix"
-},
-{
-"repo": "ordercomplete/ComfyUI-mxToolkit",
-"url": "https://github.com/ordercomplete/ComfyUI-mxToolkit",
-"branch": "main",
-"ahead": 1,
-"behind": 0,
-"last_commit": "2026-08-04T14:19:47Z",
-"stars": 0,
-"score": 4.2,
-"last_title": "Add locale files"
 },
 {
 "repo": "Packsod/ComfyUI-mxToolkit",
@@ -389,6 +378,17 @@
 "stars": 0,
 "score": 4.0,
 "last_title": "Refactor value assignment for widgets with decimals"
+},
+{
+"repo": "ordercomplete/ComfyUI-mxToolkit",
+"url": "https://github.com/ordercomplete/ComfyUI-mxToolkit",
+"branch": "main",
+"ahead": 1,
+"behind": 0,
+"last_commit": "2026-08-04T14:19:47Z",
+"stars": 0,
+"score": 3.7,
+"last_title": "Add locale files"
 },
 {
 "repo": "vreff/ComfyUI-mxToolkit",
@@ -466,7 +466,7 @@
 ]
 },
 "jags111/efficiency-nodes-comfyui": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
+"scanned": "2026-12-31T14:38:24.836155+00:00",
 "forks_listed": 164,
 "candidates": 15,
 "active": [
@@ -478,7 +478,7 @@
 "behind": 0,
 "last_commit": "2026-10-22T09:11:06Z",
 "stars": 0,
-"score": 72.5,
+"score": 72.1,
 "last_title": "add hires fix info when image save"
 },
 {
@@ -489,7 +489,7 @@
 "behind": 0,
 "last_commit": "2026-08-12T10:25:40Z",
 "stars": 1,
-"score": 7.6,
+"score": 7.2,
 "last_title": "Add modern diffusion-model LoRA XY workflow"
 }
 ]
@@ -546,13 +546,13 @@
 ]
 },
 "sipherxyz/comfyui-art-venture": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
+"scanned": "2026-12-31T14:38:24.836155+00:00",
 "forks_listed": 77,
 "candidates": 7,
 "active": []
 },
 "Derfuu/Derfuu_ComfyUI_ModdedNodes": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
+"scanned": "2026-12-31T14:38:24.836155+00:00",
 "forks_listed": 60,
 "candidates": 9,
 "active": [
@@ -581,20 +581,20 @@
 ]
 },
 "aria1th/ComfyUI-LogicUtils": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
+"scanned": "2026-12-31T14:38:24.836155+00:00",
 "forks_listed": 23,
 "candidates": 3,
 "active": []
 },
 "gseth/ControlAltAI-Nodes": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
+"scanned": "2026-12-31T14:38:24.836155+00:00",
 "forks_listed": 19,
 "candidates": 4,
 "active": []
 },
 "welltop-cn/ComfyUI-TeaCache": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
-"forks_listed": 64,
+"scanned": "2026-12-31T14:38:24.836155+00:00",
+"forks_listed": 65,
 "candidates": 21,
 "active": [
 {
@@ -605,7 +605,7 @@
 "behind": 0,
 "last_commit": "2026-09-20T15:09:25Z",
 "stars": 0,
-"score": 104.8,
+"score": 104.4,
 "last_title": "presets: rebuild anima_presets.json with the current pipeline"
 },
 {
@@ -633,9 +633,9 @@
 ]
 },
 "pythongosssss/ComfyUI-WD14-Tagger": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
-"forks_listed": 117,
-"candidates": 19,
+"scanned": "2026-12-31T14:38:24.836155+00:00",
+"forks_listed": 118,
+"candidates": 20,
 "active": [
 {
 "repo": "nestflow/ComfyUI-Booru-Tagger",
@@ -644,8 +644,8 @@
 "ahead": 58,
 "behind": 0,
 "last_commit": "2026-10-07T15:31:00Z",
-"stars": 32,
-"score": 120.9,
+"stars": 33,
+"score": 120.6,
 "last_title": "Update README with usage guide, model notes and troubleshooting"
 },
 {
@@ -656,8 +656,19 @@
 "behind": 0,
 "last_commit": "2026-08-07T12:53:21Z",
 "stars": 0,
-"score": 16.3,
+"score": 15.9,
 "last_title": "Rename the cache helpers off a name the web route already owns"
+},
+{
+"repo": "pr-uep/ComfyUI-WD14-Tagger",
+"url": "https://github.com/pr-uep/ComfyUI-WD14-Tagger",
+"branch": "main",
+"ahead": 1,
+"behind": 0,
+"last_commit": "2026-12-30T19:31:58Z",
+"stars": 0,
+"score": 12.0,
+"last_title": "Pin onnxruntime and model downloads, stop logging proxy URL"
 },
 {
 "repo": "Yoshiaki21/ComfyUI-WD14-Tagger",
@@ -667,7 +678,7 @@
 "behind": 0,
 "last_commit": "2026-08-13T03:52:16Z",
 "stars": 0,
-"score": 10.6,
+"score": 10.2,
 "last_title": "\u30bf\u30b0\u306e\u512a\u5148\u9806\u4f4d\u3092\u5909\u3048\u308b\u3088\u3046\u306b\u4fee\u6b63"
 },
 {
@@ -680,23 +691,12 @@
 "stars": 1,
 "score": 9.0,
 "last_title": "Update model to wd-vit-large-tagger-v3 in configuration files"
-},
-{
-"repo": "FrostySDXL/comfyui-image-tagger",
-"url": "https://github.com/FrostySDXL/comfyui-image-tagger",
-"branch": "main",
-"ahead": 1,
-"behind": 0,
-"last_commit": "2026-06-12T07:00:29Z",
-"stars": 0,
-"score": 2.0,
-"last_title": "docs(agent-routing): add root-level AGENTS.md"
 }
 ]
 },
 "LAOGOU-666/Comfyui-Memory_Cleanup": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
-"forks_listed": 22,
+"scanned": "2026-12-31T14:38:24.836155+00:00",
+"forks_listed": 23,
 "candidates": 6,
 "active": [
 {
@@ -707,7 +707,7 @@
 "behind": 0,
 "last_commit": "2026-08-03T03:10:24Z",
 "stars": 0,
-"score": 8.1,
+"score": 7.7,
 "last_title": "Merge branch 'main' of https://github.com/momosh106415-art/Comfyui-Memory_Cleanup"
 },
 {
@@ -724,7 +724,7 @@
 ]
 },
 "stavsap/comfyui-ollama": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
+"scanned": "2026-12-31T14:38:24.836155+00:00",
 "forks_listed": 95,
 "candidates": 17,
 "active": [
@@ -736,19 +736,19 @@
 "behind": 0,
 "last_commit": "2026-09-13T17:35:51Z",
 "stars": 0,
-"score": 48.4,
+"score": 48.0,
 "last_title": "Merge upstream main with VTS provider extensions"
 },
 {
 "repo": "spadoople/comfyui-ollama",
 "url": "https://github.com/spadoople/comfyui-ollama",
 "branch": "main",
-"ahead": 10,
+"ahead": 11,
 "behind": 0,
-"last_commit": "2026-12-06T10:48:02Z",
+"last_commit": "2026-12-27T16:10:46Z",
 "stars": 0,
-"score": 29.0,
-"last_title": "Reconcile workstation Phoenix tracing with trusted capture (#9)"
+"score": 31.8,
+"last_title": "Update dependency arize-phoenix-otel to >=0.17.4 (#10)"
 },
 {
 "repo": "Clusters/comfyui-llama",
@@ -758,7 +758,7 @@
 "behind": 0,
 "last_commit": "2026-10-10T13:27:57Z",
 "stars": 2,
-"score": 16.6,
+"score": 16.2,
 "last_title": "fix: use relative URLs so the extension works when served under a subpath"
 },
 {
@@ -780,13 +780,13 @@
 "behind": 0,
 "last_commit": "2026-10-18T07:47:46Z",
 "stars": 0,
-"score": 8.3,
+"score": 7.9,
 "last_title": "Fix thinking-model leaks into result and missing context on cloud models"
 }
 ]
 },
 "PowerHouseMan/ComfyUI-AdvancedLivePortrait": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
+"scanned": "2026-12-31T14:38:24.836155+00:00",
 "forks_listed": 120,
 "candidates": 39,
 "active": [
@@ -820,7 +820,7 @@
 "behind": 0,
 "last_commit": "2026-10-19T03:12:45Z",
 "stars": 5,
-"score": 26.1,
+"score": 25.7,
 "last_title": "Remove duplicate content in README.md"
 },
 {
@@ -837,7 +837,7 @@
 ]
 },
 "kijai/ComfyUI-segment-anything-2": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
+"scanned": "2026-12-31T14:38:24.836155+00:00",
 "forks_listed": 87,
 "candidates": 13,
 "active": [
@@ -871,13 +871,13 @@
 "behind": 0,
 "last_commit": "2026-08-27T15:27:09Z",
 "stars": 0,
-"score": 5.4,
+"score": 5.1,
 "last_title": "correct downloade to downloaded"
 }
 ]
 },
 "kijai/ComfyUI-MelBandRoFormer": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
+"scanned": "2026-12-31T14:38:24.836155+00:00",
 "forks_listed": 28,
 "candidates": 7,
 "active": [
@@ -889,16 +889,27 @@
 "behind": 0,
 "last_commit": "2026-09-16T17:07:09Z",
 "stars": 1,
-"score": 71.6,
+"score": 71.2,
 "last_title": "Add Demucs htdemucs_ft drum and four-stem separation"
 }
 ]
 },
 "lldacing/ComfyUI_PuLID_Flux_ll": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
+"scanned": "2026-12-31T14:38:24.836155+00:00",
 "forks_listed": 52,
-"candidates": 15,
+"candidates": 16,
 "active": [
+{
+"repo": "gokayfem/ComfyUI_PuLID_Flux_ll-attn",
+"url": "https://github.com/gokayfem/ComfyUI_PuLID_Flux_ll-attn",
+"branch": "main",
+"ahead": 4,
+"behind": 7,
+"last_commit": "2026-12-30T22:55:40Z",
+"stars": 0,
+"score": 18.0,
+"last_title": "Revert fork citation changes"
+},
 {
 "repo": "alexjx/ComfyUI_PuLID_Flux_ll",
 "url": "https://github.com/alexjx/ComfyUI_PuLID_Flux_ll",
@@ -909,17 +920,6 @@
 "stars": 0,
 "score": 8.0,
 "last_title": "xj: try optimize memory usage"
-},
-{
-"repo": "hkk009008-svg/ComfyUI_PuLID_Flux_ll",
-"url": "https://github.com/hkk009008-svg/ComfyUI_PuLID_Flux_ll",
-"branch": "main",
-"ahead": 1,
-"behind": 0,
-"last_commit": "2026-08-25T03:26:40Z",
-"stars": 0,
-"score": 5.3,
-"last_title": "Fix TypeError: pulid_forward_orig() unexpected keyword 'timestep_zero_index'"
 },
 {
 "repo": "grlee/ComfyUI_PuLID_Flux_ll",
@@ -933,6 +933,17 @@
 "last_title": "Absorb **kwargs in pulid_forward_orig"
 },
 {
+"repo": "hkk009008-svg/ComfyUI_PuLID_Flux_ll",
+"url": "https://github.com/hkk009008-svg/ComfyUI_PuLID_Flux_ll",
+"branch": "main",
+"ahead": 1,
+"behind": 0,
+"last_commit": "2026-08-25T03:26:40Z",
+"stars": 0,
+"score": 4.9,
+"last_title": "Fix TypeError: pulid_forward_orig() unexpected keyword 'timestep_zero_index'"
+},
+{
 "repo": "thaelr/ComfyUI_PuLID_Flux_ll",
 "url": "https://github.com/thaelr/ComfyUI_PuLID_Flux_ll",
 "branch": "main",
@@ -940,13 +951,13 @@
 "behind": 0,
 "last_commit": "2026-08-02T17:55:49Z",
 "stars": 0,
-"score": 4.1,
+"score": 3.7,
 "last_title": "Fix Flux timestep_zero_index compatibility"
 }
 ]
 },
 "orssorbit/ComfyUI-wanBlockswap": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
+"scanned": "2026-12-31T14:38:24.836155+00:00",
 "forks_listed": 17,
 "candidates": 8,
 "active": [
@@ -975,7 +986,7 @@
 ]
 },
 "cubiq/ComfyUI_InstantID": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
+"scanned": "2026-12-31T14:38:24.836155+00:00",
 "forks_listed": 133,
 "candidates": 9,
 "active": [
@@ -1026,13 +1037,25 @@
 ]
 },
 "christian-byrne/audio-separation-nodes-comfyui": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
-"forks_listed": 66,
-"candidates": 15,
-"active": []
+"scanned": "2026-12-31T14:38:24.836155+00:00",
+"forks_listed": 67,
+"candidates": 17,
+"active": [
+{
+"repo": "FurkanGozukara/audio-separation-nodes-comfyui",
+"url": "https://github.com/FurkanGozukara/audio-separation-nodes-comfyui",
+"branch": "master",
+"ahead": 2,
+"behind": 30,
+"last_commit": "2026-12-26T02:35:53Z",
+"stars": 1,
+"score": 16.7,
+"last_title": "Update README: Patreon installer, video tutorials and guides"
+}
+]
 },
 "lrzjason/Comfyui-QwenEditUtils": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
+"scanned": "2026-12-31T14:38:24.836155+00:00",
 "forks_listed": 36,
 "candidates": 5,
 "active": [
@@ -1061,7 +1084,7 @@
 ]
 },
 "bash-j/mikey_nodes": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
+"scanned": "2026-12-31T14:38:24.836155+00:00",
 "forks_listed": 29,
 "candidates": 7,
 "active": [
@@ -1073,7 +1096,7 @@
 "behind": 0,
 "last_commit": "2026-12-10T17:22:22Z",
 "stars": 0,
-"score": 19.3,
+"score": 18.9,
 "last_title": "Merge pull request #1 from ritik-devsecops/floyo/disable-blocked-nodes"
 },
 {
@@ -1101,7 +1124,7 @@
 ]
 },
 "kijai/ComfyUI-DepthAnythingV2": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
+"scanned": "2026-12-31T14:38:24.836155+00:00",
 "forks_listed": 51,
 "candidates": 6,
 "active": []
@@ -4285,8 +4308,8 @@
 ]
 },
 "kijai/ComfyUI-Florence2": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
-"forks_listed": 139,
+"scanned": "2026-12-31T14:38:24.836155+00:00",
+"forks_listed": 138,
 "candidates": 7,
 "active": [
 {
@@ -4394,8 +4417,8 @@
 ]
 },
 "kijai/ComfyUI-WanAnimatePreprocess": {
-"scanned": "2026-12-24T13:59:17.059752+00:00",
-"forks_listed": 70,
+"scanned": "2026-12-31T14:38:24.836155+00:00",
+"forks_listed": 69,
 "candidates": 10,
 "active": [
 {
@@ -4406,7 +4429,7 @@
 "behind": 0,
 "last_commit": "2026-09-21T04:09:45Z",
 "stars": 1,
-"score": 15.8,
+"score": 15.4,
 "last_title": "Update model links: yolov10x from onnx-community, ViTPose from Kijai/vitpose_comfy"
 },
 {
@@ -4417,7 +4440,7 @@
 "behind": 0,
 "last_commit": "2026-06-28T09:14:36Z",
 "stars": 1,
-"score": 5.1,
+"score": 5.0,
 "last_title": "Add directional face bbox padding"
 },
 {
@@ -4428,7 +4451,7 @@
 "behind": 0,
 "last_commit": "2026-07-25T12:34:33Z",
 "stars": 0,
-"score": 3.6,
+"score": 3.2,
 "last_title": "Add install.py to pick onnxruntime-gpu for CUDA major"
 },
 {
@@ -4439,7 +4462,7 @@
 "behind": 0,
 "last_commit": "2026-07-05T13:18:37Z",
 "stars": 0,
-"score": 2.4,
+"score": 2.1,
 "last_title": "Use CPU onnxruntime instead of onnxruntime-gpu"
 }
 ]
