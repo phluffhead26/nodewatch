@@ -59,6 +59,7 @@
 "Video",
 "ControlNet & conditioning",
 "Masking & segmentation",
+"Samplers & schedulers",
 "Workflow utilities & UI",
 "Face & portrait"
 ],
@@ -1046,6 +1047,16 @@
 ],
 "readme": true
 },
+"ComfyUI-WanAnimatePreprocess": {
+"functions": [
+"Animation"
+],
+"models": [
+"Wan"
+],
+"topics": [],
+"readme": true
+},
 "comfyui-hunyuanvideowrapper": {
 "functions": [
 "Video",
@@ -1054,16 +1065,6 @@
 ],
 "models": [
 "HunyuanVideo"
-],
-"topics": [],
-"readme": true
-},
-"ComfyUI-WanAnimatePreprocess": {
-"functions": [
-"Animation"
-],
-"models": [
-"Wan"
 ],
 "topics": [],
 "readme": true
@@ -1374,6 +1375,17 @@
 "topics": [],
 "readme": true
 },
+"reservedvram": {
+"functions": [
+"Loaders, quantization & speed",
+"Workflow utilities & UI"
+],
+"models": [
+"Generic / any"
+],
+"topics": [],
+"readme": true
+},
 "comfyui-sam2": {
 "functions": [
 "Masking & segmentation"
@@ -1386,17 +1398,6 @@
 "comfyui-nodes",
 "custom-nodes"
 ],
-"readme": true
-},
-"reservedvram": {
-"functions": [
-"Loaders, quantization & speed",
-"Workflow utilities & UI"
-],
-"models": [
-"Generic / any"
-],
-"topics": [],
 "readme": true
 },
 "comfyui_fizznodes": {
@@ -1638,11 +1639,11 @@
 "topics": [],
 "readme": true
 },
-"kaytool": {
+"comfyui-krea2edit": {
 "functions": [
-"Masking & segmentation",
 "Loaders, quantization & speed",
-"Workflow utilities & UI"
+"Samplers & schedulers",
+"3D"
 ],
 "models": [
 "Generic / any"
@@ -1650,11 +1651,11 @@
 "topics": [],
 "readme": true
 },
-"comfyui-krea2edit": {
+"kaytool": {
 "functions": [
+"Masking & segmentation",
 "Loaders, quantization & speed",
-"Samplers & schedulers",
-"3D"
+"Workflow utilities & UI"
 ],
 "models": [
 "Generic / any"
@@ -2672,18 +2673,6 @@
 "topics": [],
 "readme": true
 },
-"teacachehunyuanvideo": {
-"functions": [
-"Video",
-"Loaders, quantization & speed",
-"Workflow utilities & UI"
-],
-"models": [
-"HunyuanVideo"
-],
-"topics": [],
-"readme": true
-},
 "comfyui-jdcn": {
 "functions": [
 "Video",
@@ -2700,6 +2689,18 @@
 "comfyui-jdcn",
 "jdcn"
 ],
+"readme": true
+},
+"teacachehunyuanvideo": {
+"functions": [
+"Video",
+"Loaders, quantization & speed",
+"Workflow utilities & UI"
+],
+"models": [
+"HunyuanVideo"
+],
+"topics": [],
 "readme": true
 },
 "comfyui-ollamagemini": {
@@ -2817,22 +2818,6 @@
 "topics": [],
 "readme": true
 },
-"comfyui-autocomplete-plus": {
-"functions": [
-"Workflow utilities & UI"
-],
-"models": [
-"Generic / any"
-],
-"topics": [
-"autocomplete",
-"comfyui",
-"cooccurrence",
-"danbooru",
-"comfyui-custom-node"
-],
-"readme": true
-},
 "comfyui-agent-panel": {
 "functions": [
 "Text, LLM & prompting",
@@ -2863,17 +2848,6 @@
 "ollama",
 "self-hosted"
 ],
-"readme": true
-},
-"qwen3-tts-comfyui": {
-"functions": [
-"Audio",
-"Loaders, quantization & speed"
-],
-"models": [
-"Generic / any"
-],
-"topics": [],
 "readme": true
 },
 "ausboss-nodes": {
@@ -2914,6 +2888,33 @@
 "segment-anything",
 "upscaling"
 ],
+"readme": true
+},
+"comfyui-autocomplete-plus": {
+"functions": [
+"Workflow utilities & UI"
+],
+"models": [
+"Generic / any"
+],
+"topics": [
+"autocomplete",
+"comfyui",
+"cooccurrence",
+"danbooru",
+"comfyui-custom-node"
+],
+"readme": true
+},
+"qwen3-tts-comfyui": {
+"functions": [
+"Audio",
+"Loaders, quantization & speed"
+],
+"models": [
+"Generic / any"
+],
+"topics": [],
 "readme": true
 },
 "comfyui_creaprompt": {
@@ -3283,28 +3284,6 @@
 "topics": [],
 "readme": true
 },
-"comfyui_starnodes": {
-"functions": [
-"Upscaling",
-"Video",
-"ControlNet & conditioning",
-"LoRA management",
-"Face & portrait",
-"Image editing & inpainting",
-"Audio",
-"Text, LLM & prompting",
-"Loaders, quantization & speed",
-"Samplers & schedulers",
-"Workflow utilities & UI"
-],
-"models": [
-"Flux",
-"LTX-Video",
-"Qwen-Image"
-],
-"topics": [],
-"readme": true
-},
 "comfyui-promptchain": {
 "functions": [
 "Upscaling",
@@ -3331,6 +3310,28 @@
 "wildcards",
 "workflow-automation"
 ],
+"readme": true
+},
+"comfyui_starnodes": {
+"functions": [
+"Upscaling",
+"Video",
+"ControlNet & conditioning",
+"LoRA management",
+"Face & portrait",
+"Image editing & inpainting",
+"Audio",
+"Text, LLM & prompting",
+"Loaders, quantization & speed",
+"Samplers & schedulers",
+"Workflow utilities & UI"
+],
+"models": [
+"Flux",
+"LTX-Video",
+"Qwen-Image"
+],
+"topics": [],
 "readme": true
 },
 "confyui-node-prompt-stash-saver": {
@@ -3466,12 +3467,15 @@
 "topics": [],
 "readme": true
 },
-"flux-prompt-generator": {
+"comfyui-krea2-ostris-edit": {
 "functions": [
-"Text, LLM & prompting"
+"ControlNet & conditioning",
+"LoRA management",
+"Text, LLM & prompting",
+"Workflow utilities & UI"
 ],
 "models": [
-"Flux"
+"Generic / any"
 ],
 "topics": [],
 "readme": true
@@ -3491,15 +3495,12 @@
 ],
 "readme": true
 },
-"comfyui-krea2-ostris-edit": {
+"flux-prompt-generator": {
 "functions": [
-"ControlNet & conditioning",
-"LoRA management",
-"Text, LLM & prompting",
-"Workflow utilities & UI"
+"Text, LLM & prompting"
 ],
 "models": [
-"Generic / any"
+"Flux"
 ],
 "topics": [],
 "readme": true
@@ -3611,10 +3612,10 @@
 "topics": [],
 "readme": true
 },
-"comfyui-tripo": {
+"comfyui-axces2000": {
 "functions": [
-"Text, LLM & prompting",
-"3D"
+"Audio",
+"Workflow utilities & UI"
 ],
 "models": [
 "Generic / any"
@@ -3622,10 +3623,10 @@
 "topics": [],
 "readme": true
 },
-"comfyui-axces2000": {
+"comfyui-tripo": {
 "functions": [
-"Audio",
-"Workflow utilities & UI"
+"Text, LLM & prompting",
+"3D"
 ],
 "models": [
 "Generic / any"
@@ -3764,20 +3765,6 @@
 "topics": [],
 "readme": true
 },
-"sigmas_tools_and_the_golden_scheduler": {
-"functions": [
-"Samplers & schedulers",
-"Workflow utilities & UI"
-],
-"models": [
-"Generic / any"
-],
-"topics": [
-"comfy",
-"comfyui"
-],
-"readme": true
-},
 "comfyui-web-viewer": {
 "functions": [
 "Video",
@@ -3792,6 +3779,20 @@
 "aigc",
 "comfyui-nodes",
 "art"
+],
+"readme": true
+},
+"sigmas_tools_and_the_golden_scheduler": {
+"functions": [
+"Samplers & schedulers",
+"Workflow utilities & UI"
+],
+"models": [
+"Generic / any"
+],
+"topics": [
+"comfy",
+"comfyui"
 ],
 "readme": true
 },
@@ -3836,19 +3837,6 @@
 "topics": [],
 "readme": true
 },
-"ComfyUI-Distributed": {
-"functions": [
-"Upscaling",
-"Video"
-],
-"models": [
-"Generic / any"
-],
-"topics": [
-"comfyui"
-],
-"readme": true
-},
 "ComfyUI-MiniMaxH3Mod": {
 "functions": [
 "Video",
@@ -3866,6 +3854,19 @@
 "comfyui-manager",
 "comfyui-nodes",
 "vibe-coded"
+],
+"readme": true
+},
+"ComfyUI-Distributed": {
+"functions": [
+"Upscaling",
+"Video"
+],
+"models": [
+"Generic / any"
+],
+"topics": [
+"comfyui"
 ],
 "readme": true
 },
@@ -4006,16 +4007,6 @@
 ],
 "readme": true
 },
-"comfyui-ycyy-lorainfo": {
-"functions": [
-"LoRA management"
-],
-"models": [
-"Generic / any"
-],
-"topics": [],
-"readme": true
-},
 "Comfyui-MMH3-UltimateUpscale": {
 "functions": [
 "Upscaling",
@@ -4026,6 +4017,16 @@
 ],
 "models": [
 "LTX-Video"
+],
+"topics": [],
+"readme": true
+},
+"comfyui-ycyy-lorainfo": {
+"functions": [
+"LoRA management"
+],
+"models": [
+"Generic / any"
 ],
 "topics": [],
 "readme": true

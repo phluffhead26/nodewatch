@@ -4468,7 +4468,7 @@
 ]
 },
 "phazei/ComfyUI-HunyuanVideo-Foley": {
-"scanned": "2026-12-25T13:54:20.235651+00:00",
+"scanned": "2027-01-01T15:03:41.551850+00:00",
 "forks_listed": 6,
 "candidates": 0,
 "active": []
@@ -4486,7 +4486,7 @@
 "active": []
 },
 "ltdrdata/was-node-suite-comfyui": {
-"scanned": "2026-12-25T13:54:20.235651+00:00",
+"scanned": "2027-01-01T15:03:41.551850+00:00",
 "forks_listed": 43,
 "candidates": 10,
 "active": [
@@ -4498,19 +4498,19 @@
 "behind": 6,
 "last_commit": "2026-11-11T07:45:44Z",
 "stars": 1,
-"score": 110.6,
+"score": 110.2,
 "last_title": "fix: address PR review feedback for JPEG workflow support"
 },
 {
 "repo": "FurkanGozukara/was-node-suite-comfyui",
 "url": "https://github.com/FurkanGozukara/was-node-suite-comfyui",
 "branch": "main",
-"ahead": 2,
+"ahead": 4,
 "behind": 0,
-"last_commit": "2026-12-03T20:03:15Z",
+"last_commit": "2026-12-27T06:21:08Z",
 "stars": 0,
-"score": 12.8,
-"last_title": "Replace the dead hits.seeyoufarm.com counter with a working hits.sh counter"
+"score": 17.7,
+"last_title": "Add SECourses notice"
 }
 ]
 },
@@ -4624,7 +4624,7 @@
 ]
 },
 "huwhitememes/comfyui-krea2-conditioning": {
-"scanned": "2026-12-25T13:54:20.235651+00:00",
+"scanned": "2027-01-01T15:03:41.551850+00:00",
 "forks_listed": 15,
 "candidates": 2,
 "active": [
@@ -4636,7 +4636,7 @@
 "behind": 0,
 "last_commit": "2026-08-16T22:57:27Z",
 "stars": 0,
-"score": 6.8,
+"score": 6.4,
 "last_title": "readme"
 },
 {
@@ -4653,7 +4653,7 @@
 ]
 },
 "ethanfel/ComfyUI-Krea2TextEncoder": {
-"scanned": "2026-12-25T13:54:20.235651+00:00",
+"scanned": "2027-01-01T15:03:41.551850+00:00",
 "forks_listed": 13,
 "candidates": 3,
 "active": [
@@ -4665,7 +4665,7 @@
 "behind": 0,
 "last_commit": "2026-07-30T02:49:52Z",
 "stars": 1,
-"score": 8.8,
+"score": 8.4,
 "last_title": "add image_end_percent"
 },
 {
@@ -4676,7 +4676,7 @@
 "behind": 0,
 "last_commit": "2026-07-06T06:13:45Z",
 "stars": 0,
-"score": 8.4,
+"score": 8.1,
 "last_title": "Save current Comfy worktree"
 }
 ]
