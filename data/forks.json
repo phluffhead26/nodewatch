@@ -1130,14 +1130,14 @@
 "active": []
 },
 "theUpsider/ComfyUI-Logic": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 42,
 "candidates": 2,
 "active": []
 },
 "EllangoK/ComfyUI-post-processing-nodes": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
-"forks_listed": 38,
+"scanned": "2027-01-02T13:49:56.454779+00:00",
+"forks_listed": 39,
 "candidates": 6,
 "active": [
 {
@@ -1148,7 +1148,7 @@
 "behind": 0,
 "last_commit": "2026-10-31T12:57:03Z",
 "stars": 0,
-"score": 8.9,
+"score": 8.5,
 "last_title": "fix: escape the backslash in the ASCII art character ramp"
 },
 {
@@ -1159,7 +1159,7 @@
 "behind": 0,
 "last_commit": "2026-10-23T12:14:19Z",
 "stars": 0,
-"score": 8.4,
+"score": 8.1,
 "last_title": "add requirements.txt - cv2/Pillow/numpy/torch declared"
 },
 {
@@ -1170,13 +1170,13 @@
 "behind": 0,
 "last_commit": "2026-09-29T02:46:29Z",
 "stars": 0,
-"score": 7.1,
+"score": 6.7,
 "last_title": "corrected return types (from IMAGE to MASK) of HSVThresholdMask and CannyEdgeMask; added conversion of 0-255 values from"
 }
 ]
 },
 "SeanScripts/ComfyUI-Unload-Model": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 17,
 "candidates": 6,
 "active": [
@@ -1205,7 +1205,7 @@
 ]
 },
 "kijai/ComfyUI-HunyuanVideoWrapper": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 112,
 "candidates": 6,
 "active": [
@@ -1223,7 +1223,7 @@
 ]
 },
 "john-mnz/ComfyUI-Inspyrenet-Rembg": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 43,
 "candidates": 40,
 "active": [
@@ -1257,7 +1257,7 @@
 "behind": 0,
 "last_commit": "2026-12-16T13:21:02Z",
 "stars": 0,
-"score": 13.5,
+"score": 13.1,
 "last_title": "Remove Sync upstream workflow"
 },
 {
@@ -1285,21 +1285,10 @@
 ]
 },
 "justUmen/Bjornulf_custom_nodes": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
-"forks_listed": 62,
+"scanned": "2027-01-02T13:49:56.454779+00:00",
+"forks_listed": 61,
 "candidates": 11,
 "active": [
-{
-"repo": "zdaar/Bjornulf_custom_nodes",
-"url": "https://github.com/zdaar/Bjornulf_custom_nodes",
-"branch": "main",
-"ahead": 1,
-"behind": 0,
-"last_commit": "2026-09-13T19:30:56Z",
-"stars": 0,
-"score": 6.3,
-"last_title": "Advanced Write Text: make seed a required input"
-},
 {
 "repo": "null-angel/Bjornulf_custom_nodes",
 "url": "https://github.com/null-angel/Bjornulf_custom_nodes",
@@ -1310,11 +1299,22 @@
 "stars": 0,
 "score": 6.0,
 "last_title": "Replace pydub with pedalboard, soundfile, and sounddevice for Python 3.13 compatibility"
+},
+{
+"repo": "zdaar/Bjornulf_custom_nodes",
+"url": "https://github.com/zdaar/Bjornulf_custom_nodes",
+"branch": "main",
+"ahead": 1,
+"behind": 0,
+"last_commit": "2026-09-13T19:30:56Z",
+"stars": 0,
+"score": 5.9,
+"last_title": "Advanced Write Text: make seed a required input"
 }
 ]
 },
 "jtydhr88/ComfyUI-Workflow-Encrypt": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 19,
 "candidates": 15,
 "active": [
@@ -1326,7 +1326,7 @@
 "behind": 0,
 "last_commit": "2026-11-14T11:30:49Z",
 "stars": 0,
-"score": 9.7,
+"score": 9.3,
 "last_title": "Create copy-upstream-releases.yml"
 },
 {
@@ -1354,7 +1354,7 @@
 ]
 },
 "kijai/ComfyUI-IC-Light": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 59,
 "candidates": 2,
 "active": [
@@ -1383,8 +1383,8 @@
 ]
 },
 "kijai/ComfyUI-MMAudio": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
-"forks_listed": 81,
+"scanned": "2027-01-02T13:49:56.454779+00:00",
+"forks_listed": 82,
 "candidates": 9,
 "active": [
 {
@@ -1395,8 +1395,19 @@
 "behind": 0,
 "last_commit": "2026-10-30T21:23:29Z",
 "stars": 0,
-"score": 30.9,
+"score": 30.5,
 "last_title": "feat: add video looping (loop/pingpong/none) and video_fps controls to maintain 1.0x playback speed for long audio"
+},
+{
+"repo": "andreyvagner74-art/ComfyUI-MMAudio",
+"url": "https://github.com/andreyvagner74-art/ComfyUI-MMAudio",
+"branch": "main",
+"ahead": 3,
+"behind": 0,
+"last_commit": "2027-01-01T11:25:34Z",
+"stars": 0,
+"score": 15.9,
+"last_title": "Add files via upload"
 },
 {
 "repo": "elias-fox/ComfyUI-MMAudio",
@@ -1412,8 +1423,8 @@
 ]
 },
 "cubiq/ComfyUI_FaceAnalysis": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
-"forks_listed": 70,
+"scanned": "2027-01-02T13:49:56.454779+00:00",
+"forks_listed": 69,
 "candidates": 7,
 "active": [
 {
@@ -1463,7 +1474,7 @@
 ]
 },
 "cubiq/PuLID_ComfyUI": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 66,
 "candidates": 6,
 "active": [
@@ -1514,13 +1525,13 @@
 ]
 },
 "shinich39/comfyui-get-meta": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 6,
 "candidates": 0,
 "active": []
 },
 "AIGODLIKE/AIGODLIKE-COMFYUI-TRANSLATION": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 165,
 "candidates": 7,
 "active": [
@@ -1532,7 +1543,7 @@
 "behind": 0,
 "last_commit": "2026-07-19T13:09:28Z",
 "stars": 0,
-"score": 81.1,
+"score": 80.7,
 "last_title": "\u4fee\u590dLayerStyle\u7ffb\u8bd1\uff1a\u952e\u540d\u4eceDisplayName\u683c\u5f0f\u6539\u4e3aPython\u7c7b\u540d\u4ee5\u5339\u914dAIGODLIKE class_type\u67e5\u627e"
 },
 {
@@ -1571,7 +1582,7 @@
 ]
 },
 "lldacing/ComfyUI_Patches_ll": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 10,
 "candidates": 1,
 "active": [
@@ -1589,13 +1600,13 @@
 ]
 },
 "alt-key-project/comfyui-dream-project": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 15,
 "candidates": 2,
 "active": []
 },
 "kijai/ComfyUI-FluxTrainer": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 109,
 "candidates": 23,
 "active": [
@@ -1607,7 +1618,7 @@
 "behind": 0,
 "last_commit": "2026-11-23T17:47:48Z",
 "stars": 0,
-"score": 28.2,
+"score": 27.8,
 "last_title": "Fix Validation node"
 },
 {
@@ -1618,7 +1629,7 @@
 "behind": 0,
 "last_commit": "2026-12-09T09:45:32Z",
 "stars": 0,
-"score": 23.1,
+"score": 22.7,
 "last_title": "Merge pull request #2 from FloyoAI/fix/anima-output-permissions"
 },
 {
@@ -1629,7 +1640,7 @@
 "behind": 0,
 "last_commit": "2026-09-09T12:16:35Z",
 "stars": 0,
-"score": 22.0,
+"score": 21.6,
 "last_title": "Add blocks_to_swap support for Z-Image LoRA training (GPU-validated)"
 },
 {
@@ -1646,7 +1657,7 @@
 ]
 },
 "FizzleDorf/ComfyUI_FizzNodes": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 68,
 "candidates": 8,
 "active": [
@@ -1697,7 +1708,7 @@
 ]
 },
 "lldacing/ComfyUI_BiRefNet_ll": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 30,
 "candidates": 5,
 "active": [
@@ -1709,7 +1720,7 @@
 "behind": 0,
 "last_commit": "2026-12-03T13:43:05Z",
 "stars": 21,
-"score": 122.2,
+"score": 121.7,
 "last_title": "[CI/CD] Bumped GHA versions"
 },
 {
@@ -1748,7 +1759,7 @@
 ]
 },
 "edelvarden/comfyui_image_metadata_extension": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 21,
 "candidates": 8,
 "active": [
@@ -1771,7 +1782,7 @@
 "behind": 0,
 "last_commit": "2026-09-12T10:09:06Z",
 "stars": 8,
-"score": 35.7,
+"score": 35.3,
 "last_title": "Please use https://github.com/cyberdeliaAI/comfyui-cyberdelia-metadata/"
 },
 {
@@ -1782,7 +1793,7 @@
 "behind": 0,
 "last_commit": "2026-09-11T08:24:24Z",
 "stars": 0,
-"score": 10.1,
+"score": 9.7,
 "last_title": "feat: \u65b0\u589e\u5386\u53f2\u9884\u89c8\u8282\u70b9\uff0c\u754c\u9762\u4e0e\u6587\u6863\u4e2d\u6587\u5316"
 },
 {
@@ -1793,13 +1804,13 @@
 "behind": 0,
 "last_commit": "2026-07-03T01:07:15Z",
 "stars": 0,
-"score": 6.2,
+"score": 6.0,
 "last_title": "Merge pull request #1 from fflosi/fflosi/local-changes"
 }
 ]
 },
 "kijai/ComfyUI-LivePortraitKJ": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 183,
 "candidates": 21,
 "active": [
@@ -1811,7 +1822,7 @@
 "behind": 0,
 "last_commit": "2026-08-06T01:53:18Z",
 "stars": 0,
-"score": 4.1,
+"score": 3.7,
 "last_title": "Add standalone photo-to-video service, decoupled from ComfyUI"
 },
 {
@@ -1822,13 +1833,13 @@
 "behind": 0,
 "last_commit": "2026-07-12T08:24:00Z",
 "stars": 0,
-"score": 2.7,
+"score": 2.3,
 "last_title": "Update mp_utils.py"
 }
 ]
 },
 "digitaljohn/comfyui-propost": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 20,
 "candidates": 11,
 "active": [
@@ -1836,12 +1847,12 @@
 "repo": "speedyrulz/comfyui-propost",
 "url": "https://github.com/speedyrulz/comfyui-propost",
 "branch": "master",
-"ahead": 1,
+"ahead": 3,
 "behind": 0,
-"last_commit": "2026-08-10T14:03:53Z",
+"last_commit": "2026-12-30T03:34:22Z",
 "stars": 1,
-"score": 7.4,
-"last_title": "Run all nodes on the GPU (#1)"
+"score": 18.8,
+"last_title": "Merge pull request #2 from speedyrulz/claude/pr-attribution-rule"
 },
 {
 "repo": "huixingyun/comfyui-propost",
@@ -1857,7 +1868,7 @@
 ]
 },
 "nullquant/ComfyUI-BrushNet": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 52,
 "candidates": 10,
 "active": [
@@ -1908,10 +1919,21 @@
 ]
 },
 "zhangp365/ComfyUI-utils-nodes": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 15,
 "candidates": 2,
 "active": [
+{
+"repo": "FurkanGozukara/ComfyUI-utils-nodes",
+"url": "https://github.com/FurkanGozukara/ComfyUI-utils-nodes",
+"branch": "master",
+"ahead": 5,
+"behind": 0,
+"last_commit": "2026-12-26T20:20:15Z",
+"stars": 0,
+"score": 19.7,
+"last_title": "Add SECourses notice"
+},
 {
 "repo": "FloyoAI/ComfyUI-utils-nodes",
 "url": "https://github.com/FloyoAI/ComfyUI-utils-nodes",
@@ -1920,32 +1942,21 @@
 "behind": 10,
 "last_commit": "2026-12-10T12:44:01Z",
 "stars": 0,
-"score": 15.1,
+"score": 14.7,
 "last_title": "Merge pull request #1 from FloyoAI/block-prod-restricted-nodes"
-},
-{
-"repo": "FurkanGozukara/ComfyUI-utils-nodes",
-"url": "https://github.com/FurkanGozukara/ComfyUI-utils-nodes",
-"branch": "master",
-"ahead": 3,
-"behind": 0,
-"last_commit": "2026-08-19T01:13:50Z",
-"stars": 0,
-"score": 8.8,
-"last_title": "Make utils logging Windows-safe"
 }
 ]
 },
 "ChangeTheConstants/SeedVarianceEnhancer": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 3,
 "candidates": 0,
 "active": []
 },
 "MrForExample/ComfyUI-3D-Pack": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
-"forks_listed": 175,
-"candidates": 51,
+"scanned": "2027-01-02T13:49:56.454779+00:00",
+"forks_listed": 176,
+"candidates": 53,
 "active": [
 {
 "repo": "PozzettiAndrea/ComfyUI-3D-Pack-enved",
@@ -1955,7 +1966,7 @@
 "behind": 0,
 "last_commit": "2026-08-16T12:33:19Z",
 "stars": 2,
-"score": 29.4,
+"score": 29.0,
 "last_title": "Follow the rename through the remaining docstrings and comfy-test header"
 },
 {
@@ -1966,13 +1977,13 @@
 "behind": 0,
 "last_commit": "2026-07-07T00:17:39Z",
 "stars": 0,
-"score": 12.4,
+"score": 12.1,
 "last_title": "fix hy3d v2 import"
 }
 ]
 },
 "idrirap/ComfyUI-Lora-Auto-Trigger-Words": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 24,
 "candidates": 2,
 "active": []
@@ -2018,7 +2029,7 @@
 ]
 },
 "wallen0322/ComfyUI-Wan22FMLF": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 27,
 "candidates": 5,
 "active": [
@@ -2058,7 +2069,7 @@
 ]
 },
 "SLAPaper/ComfyUI-Image-Selector": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 17,
 "candidates": 1,
 "active": []
@@ -4290,7 +4301,7 @@
 "active": []
 },
 "kijai/ComfyUI-SUPIR": {
-"scanned": "2026-12-26T13:11:22.694934+00:00",
+"scanned": "2027-01-02T13:49:56.454779+00:00",
 "forks_listed": 128,
 "candidates": 7,
 "active": [
@@ -4696,6 +4707,35 @@
 "stars": 0,
 "score": 56.4,
 "last_title": "Add LoRA loader to ZIT Remix template"
+}
+]
+},
+"melMass/comfy_mtb": {
+"scanned": "2027-01-02T13:49:56.454779+00:00",
+"forks_listed": 86,
+"candidates": 6,
+"active": [
+{
+"repo": "Randy420Marsh/comfy_mtb",
+"url": "https://github.com/Randy420Marsh/comfy_mtb",
+"branch": "main",
+"ahead": 5,
+"behind": 0,
+"last_commit": "2026-10-29T17:12:39Z",
+"stars": 0,
+"score": 16.4,
+"last_title": "Merge branch 'melMass:main' into main"
+},
+{
+"repo": "SamTyurenkov/comfy_mtb",
+"url": "https://github.com/SamTyurenkov/comfy_mtb",
+"branch": "main",
+"ahead": 2,
+"behind": 0,
+"last_commit": "2026-07-06T11:32:21Z",
+"stars": 0,
+"score": 4.0,
+"last_title": "test mtb imagecompositemasked"
 }
 ]
 }
